@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" fill="none">
+  <defs>
+    <linearGradient id="bg-water" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#010028"/>
+      <stop offset="50%" stop-color="#030163"/>
+      <stop offset="100%" stop-color="#0B227C"/>
+    </linearGradient>
+    <radialGradient id="glow-water" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#5B8DEF" stop-opacity="0.32"/>
+      <stop offset="55%" stop-color="#C8A24A" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#030163" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold-water" x1="300" y1="120" x2="500" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F2DB9C"/>
+      <stop offset="55%" stop-color="#C8A24A"/>
+      <stop offset="100%" stop-color="#9A782D"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg-water)"/>
+  <rect width="800" height="500" fill="url(#glow-water)"/>
+  <!-- Concentric Water Ripples -->
+  <ellipse cx="400" cy="340" rx="280" ry="62" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="1.4"/>
+  <ellipse cx="400" cy="340" rx="205" ry="44" stroke="#E4C67B" stroke-opacity="0.24" stroke-width="1.4"/>
+  <ellipse cx="400" cy="340" rx="130" ry="26" stroke="#E4C67B" stroke-opacity="0.45" stroke-width="1.6"/>
+  <!-- Solar Array Rays -->
+  <g stroke="#E4C67B" stroke-opacity="0.32" stroke-width="1.5" stroke-linecap="round">
+    <path d="M400 72V102"/>
+    <path d="M320 96L338 120"/>
+    <path d="M480 96L462 120"/>
+    <path d="M268 156L294 170"/>
+    <path d="M532 156L506 170"/>
+  </g>
+  <!-- Water Droplet Emblem -->
+  <path d="M400 132C400 132 326 226 326 276C326 317 359 350 400 350C441 350 474 317 474 276C474 226 400 132 400 132Z" fill="#020144" fill-opacity="0.72" stroke="url(#gold-water)" stroke-width="2.8"/>
+  <path d="M362 280C362 302 379 318 400 318" stroke="#E4C67B" stroke-width="2.4" stroke-linecap="round" stroke-opacity="0.8"/>
+  <!-- Clean Wave Horizon -->
+  <path d="M120 398C200 380 280 416 360 398C440 380 520 416 600 398C640 389 668 394 690 400" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.8" stroke-linecap="round"/>
+  <rect x="34" y="34" width="732" height="432" rx="18" stroke="#E4C67B" stroke-opacity="0.2" stroke-width="1.2"/>
+</svg>

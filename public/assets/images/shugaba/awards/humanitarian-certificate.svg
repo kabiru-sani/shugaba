@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 340" width="440" height="340" fill="none">
+  <defs>
+    <linearGradient id="giltFrame3" x1="0" y1="0" x2="440" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6E19C"/>
+      <stop offset="35%" stop-color="#C89D3C"/>
+      <stop offset="70%" stop-color="#8A6418"/>
+      <stop offset="100%" stop-color="#E7C973"/>
+    </linearGradient>
+    <linearGradient id="parchment3" x1="0" y1="0" x2="440" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFDF7"/>
+      <stop offset="100%" stop-color="#F4ECD6"/>
+    </linearGradient>
+  </defs>
+  <!-- Ornate Gilded Certificate Frame -->
+  <rect x="14" y="14" width="412" height="312" rx="6" fill="url(#giltFrame3)"/>
+  <rect x="28" y="28" width="384" height="284" rx="2" fill="#593E0E"/>
+  <rect x="34" y="34" width="372" height="272" fill="url(#parchment3)"/>
+  <rect x="46" y="46" width="348" height="248" stroke="#C8A24A" stroke-width="1.5"/>
+  <rect x="52" y="52" width="336" height="236" stroke="#030163" stroke-opacity="0.28" stroke-width="1"/>
+  <!-- Corner Ribbon Accent -->
+  <path d="M310 46H394V140L310 46Z" fill="#030163" fill-opacity="0.92"/>
+  <path d="M332 46H394V116L332 46Z" fill="#C8A24A" fill-opacity="0.85"/>
+  <!-- Certificate Header & Text -->
+  <text x="200" y="92" text-anchor="middle" fill="#030163" font-family="sans-serif" font-size="9.5" font-weight="700" letter-spacing="2.4">CERTIFICATE OF HONOUR</text>
+  <text x="200" y="130" text-anchor="middle" fill="#030163" font-family="Georgia, serif" font-size="22" font-weight="700" font-style="italic">Humanitarian Excellence</text>
+  <line x1="112" y1="146" x2="288" y2="146" stroke="#C8A24A" stroke-width="1.4"/>
+  <text x="200" y="172" text-anchor="middle" fill="#4B5066" font-family="sans-serif" font-size="9" letter-spacing="1.4">PROUDLY PRESENTED TO</text>
+  <text x="200" y="200" text-anchor="middle" fill="#0E1126" font-family="Georgia, serif" font-size="16" font-weight="700">CP USMAN MUSA SHUGABA</text>
+  <text x="200" y="226" text-anchor="middle" fill="#4B5066" font-family="Georgia, serif" font-size="10.5">For Free Orphan Education &amp; Community Welfare</text>
+  <text x="200" y="244" text-anchor="middle" fill="#4B5066" font-family="Georgia, serif" font-size="10">Kaduna South • Federal Republic of Nigeria</text>
+  <!-- Gold Seal -->
+  <circle cx="338" cy="236" r="24" fill="#C8A24A" stroke="#8A6418" stroke-width="2"/>
+  <circle cx="338" cy="236" r="17" stroke="#FFFDF7" stroke-dasharray="2 2" stroke-width="1"/>
+  <path d="M331 256L327 280L338 273L349 280L345 256" fill="#030163"/>
+</svg>

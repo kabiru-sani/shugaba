@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 440" width="380" height="440" fill="none">
+  <defs>
+    <linearGradient id="mahogany1" x1="0" y1="0" x2="380" y2="440" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5C2E18"/>
+      <stop offset="50%" stop-color="#3B1A0B"/>
+      <stop offset="100%" stop-color="#220D04"/>
+    </linearGradient>
+    <linearGradient id="goldPlate1" x1="60" y1="60" x2="320" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8E7B0"/>
+      <stop offset="45%" stop-color="#D4AF52"/>
+      <stop offset="100%" stop-color="#9A7624"/>
+    </linearGradient>
+    <linearGradient id="velvet1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#052E1F"/>
+      <stop offset="100%" stop-color="#021910"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer Wood Bevel Plaque -->
+  <rect x="20" y="18" width="340" height="404" rx="10" fill="url(#mahogany1)" stroke="#7E4528" stroke-width="2"/>
+  <rect x="34" y="32" width="312" height="376" rx="6" fill="url(#velvet1)" stroke="#C8A24A" stroke-width="1.8"/>
+  <rect x="44" y="42" width="292" height="356" rx="4" stroke="#E4C67B" stroke-opacity="0.45" stroke-width="1"/>
+  <!-- Sovereign Presidential Seal Medallion -->
+  <circle cx="190" cy="120" r="46" fill="#030163" stroke="url(#goldPlate1)" stroke-width="3"/>
+  <circle cx="190" cy="120" r="36" stroke="#F8E7B0" stroke-opacity="0.65" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <path d="M190 92L197 110L216 110L201 121L206 139L190 128L174 139L179 121L164 110L183 110L190 92Z" fill="url(#goldPlate1)"/>
+  <!-- Ribbon Tails -->
+  <path d="M172 162L166 196L180 186L190 196L200 186L214 196L208 162" fill="#C8A24A" fill-opacity="0.88"/>
+  <!-- Engraved Gold Plate -->
+  <rect x="68" y="212" width="244" height="156" rx="4" fill="url(#goldPlate1)"/>
+  <rect x="75" y="219" width="230" height="142" rx="2" stroke="#3B1A0B" stroke-opacity="0.55" stroke-width="1.2"/>
+  <text x="190" y="246" text-anchor="middle" fill="#220D04" font-family="Georgia, serif" font-size="11" font-weight="700" letter-spacing="2">THE PRESIDENCY • NIGERIA</text>
+  <line x1="115" y1="256" x2="265" y2="256" stroke="#3B1A0B" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="190" y="280" text-anchor="middle" fill="#1A0A02" font-family="Georgia, serif" font-size="15" font-weight="700">PRESIDENTIAL</text>
+  <text x="190" y="300" text-anchor="middle" fill="#1A0A02" font-family="Georgia, serif" font-size="15" font-weight="700">COMMENDATION</text>
+  <text x="190" y="324" text-anchor="middle" fill="#3B1A0B" font-family="sans-serif" font-size="9.5" font-weight="600" letter-spacing="1.2">CP USMAN MUSA SHUGABA</text>
+  <text x="190" y="344" text-anchor="middle" fill="#3B1A0B" font-family="Georgia, serif" font-size="9.5" font-style="italic">Loyalty, Discipline &amp; Vigilance</text>
+</svg>

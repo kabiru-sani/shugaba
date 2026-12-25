@@ -1,838 +1,645 @@
 <div>
-    <!-- tmp banner area start -->
-    <div class="tmp-banner-one-area">
-        <div class="container">
-            <div class="banner-one-main-wrapper">
-                <div class="row align-items-center">
-                    <div class="col-lg-6 order-lg-2">
-                        <div class="banner-right-content">
-                            <img class="tmp-scroll-trigger tmp-zoom-in animation-order-1" src="{{ asset('assets/images/banner/shugaba.png') }}" alt="USMAN MUSA SHUGABA">
-                            <h2 class="banner-big-text-1 up-down">CP SHUGABA</h2>
-                            <h2 class="banner-big-text-2 up-down-2">CP SHUGABA</h2>
+    {{-- =====================================================================
+         HERO SECTION — Sovereign #030163 Editorial Presence
+    ====================================================================== --}}
+    <section class="sg-hero">
+        <div class="sg-container">
+            <div class="sg-hero-grid">
+                <div>
+                    <div class="sg-hero-badge">
+                        <span class="sg-hero-badge-dot"></span>
+                        {{ $settings['hero_badge'] }}
+                    </div>
+
+                    <h1 class="sg-hero-title">
+                        {{ $settings['hero_title_main'] }} <span class="gold-accent">{{ $settings['hero_title_accent'] }}</span>
+                    </h1>
+
+                    <p class="sg-hero-motto">
+                        {{ $settings['hero_motto'] }}
+                    </p>
+
+                    <p class="sg-hero-desc">
+                        {{ $settings['hero_desc'] }}
+                    </p>
+
+                    <div class="sg-hero-actions">
+                        <a href="{{ route('about') }}" class="sg-btn sg-btn-gold">
+                            Explore Biography
+                            <svg class="arrow-shift" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
+                        </a>
+                        <a href="{{ route('initiatives') }}" class="sg-btn sg-btn-outline-light">
+                            Community Initiatives
+                        </a>
+                    </div>
+
+                    <div class="sg-hero-roles">
+                        <div class="sg-hero-role-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                            <span>Police Officer &amp; CPSO</span>
+                        </div>
+                        <div class="sg-hero-role-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                            <span>UN Peacekeeping Veteran</span>
+                        </div>
+                        <div class="sg-hero-role-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                            <span>Humanitarian &amp; Patriot</span>
                         </div>
                     </div>
-                    <div class="col-lg-6 order-lg-1">
-                        <div class="inner">
-                            <h1 class="title tmp-scroll-trigger tmp-fade-in animation-order-2 mt--5">
-                                CP USMAN MUSA SHUGABA <br>
-                                <span class="header-caption">
-                                    <span class="cd-headline clip is-full-width">
-                                        <span class="cd-words-wrapper">
-                                            <b class="is-visible theme-gradient">A Police Officer</b>
-                                            <b class="is-hidden theme-gradient">A Patriot</b>
-                                            <b class="is-hidden theme-gradient">A Philanthropist</b>
-                                        </span>
+                </div>
+
+                <div class="sg-hero-visual">
+                    <div id="sg-hero-stage" class="sg-hero-stage">
+                        {{-- Ambient Concentric Orbital Rings --}}
+                        <svg class="sg-hero-orbits" viewBox="0 0 560 560" fill="none" aria-hidden="true">
+                            <circle cx="280" cy="280" r="268" stroke="url(#sg-orb-gold)" stroke-opacity="0.22" stroke-width="1"/>
+                            <circle cx="280" cy="280" r="236" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1" stroke-dasharray="4 10"/>
+                            <circle cx="280" cy="280" r="204" stroke="url(#sg-orb-gold)" stroke-opacity="0.28" stroke-width="1"/>
+                            <circle cx="280" cy="280" r="172" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="1"/>
+                            <path d="M280 12 A268 268 0 0 1 548 280" stroke="url(#sg-orb-gold)" stroke-width="2" stroke-linecap="round" stroke-opacity="0.65"/>
+                            <path d="M280 548 A268 268 0 0 1 12 280" stroke="url(#sg-orb-gold)" stroke-width="1.5" stroke-linecap="round" stroke-opacity="0.35"/>
+                            <defs>
+                                <linearGradient id="sg-orb-gold" x1="0" y1="0" x2="560" y2="560" gradientUnits="userSpaceOnUse">
+                                    <stop offset="0%" stop-color="#F7E5AE"/>
+                                    <stop offset="50%" stop-color="#C8A24A"/>
+                                    <stop offset="100%" stop-color="#F7E5AE" stop-opacity="0.2"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+
+                        {{-- Offset Duotone Atmospheric Backdrop Plate --}}
+                        <div class="sg-hero-backdrop-plate" data-parallax="-10" aria-hidden="true">
+                            <img
+                                src="{{ asset('assets/images/shugaba/photos/cpso-president-tinubu.jpg') }}"
+                                alt=""
+                                class="sg-photo-hq sg-fit-top"
+                                loading="eager"
+                            >
+                        </div>
+
+                        {{-- Primary Sculptural Sovereign Arch Portrait --}}
+                        <div class="sg-hero-arch" data-parallax="8">
+                            <img
+                                id="sg-hero-main-img"
+                                src="{{ asset($settings['hero_image']) }}"
+                                alt="CP Usman Musa Shugaba — Commissioner of Police in Official Uniform"
+                                class="sg-hero-arch-img sg-photo-hq sg-fit-top"
+                                loading="eager"
+                                decoding="async"
+                            >
+                            <div class="sg-hero-arch-scrim" aria-hidden="true"></div>
+                            <div class="sg-hero-arch-inner-rim" aria-hidden="true"></div>
+                        </div>
+
+                        {{-- Top-Right Floating Circular Vignette Medallion --}}
+                        <a href="#gallery" class="sg-hero-medallion" data-parallax="18" title="Explore Visual Journey of Leadership">
+                            <img
+                                src="{{ asset('assets/images/shugaba/photos/cpso-state-visit-uk.jpg') }}"
+                                alt="Presidential State Visit Security Duty"
+                                class="sg-photo-hq sg-fit-top"
+                                loading="eager"
+                            >
+                            <span class="sg-hero-medallion-label">State Visit</span>
+                        </a>
+
+                        {{-- Rotating Gold Sovereign Crest Seal --}}
+                        <div class="sg-hero-crest-seal" data-parallax="-14" aria-hidden="true">
+                            <svg viewBox="0 0 120 120" width="96" height="96">
+                                <defs>
+                                    <path id="sg-seal-circle" d="M 60, 60 m -44, 0 a 44,44 0 1,1 88,0 a 44,44 0 1,1 -88,0"/>
+                                </defs>
+                                <text fill="#E4C67B" font-size="8.2" font-weight="700" letter-spacing="3.2" font-family="Plus Jakarta Sans, sans-serif">
+                                    <textPath href="#sg-seal-circle">INTEGRITY • DISCIPLINE • SERVICE • NIGERIA •</textPath>
+                                </text>
+                            </svg>
+                            <span class="sg-hero-crest-star">
+                                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                            </span>
+                        </div>
+
+                        {{-- Bottom-Left Floating Glass Credential Plaque --}}
+                        <div class="sg-hero-glass-card" data-parallax="14">
+                            <div class="sg-hero-glass-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                            </div>
+                            <div>
+                                <div id="sg-hero-card-title" class="sg-hero-glass-title">CP Usman Musa Shugaba</div>
+                                <div id="sg-hero-card-sub" class="sg-hero-glass-sub">CPSO &bull; The Presidency, Nigeria</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    {{-- Interactive 3-Facet Portrait Switcher --}}
+                    <div id="sg-hero-switcher" class="sg-hero-switcher" role="tablist" aria-label="Switch portrait view">
+                        <button
+                            type="button"
+                            class="sg-switcher-pill active"
+                            data-hero-portrait="{{ asset($settings['hero_image']) }}"
+                            data-hero-title="CP Usman Musa Shugaba"
+                            data-hero-sub="CPSO • The Presidency, Nigeria"
+                        >
+                            Uniform (CP)
+                        </button>
+                        <button
+                            type="button"
+                            class="sg-switcher-pill"
+                            data-hero-portrait="{{ asset('assets/images/shugaba/photos/traditional-portrait-white.jpg') }}"
+                            data-hero-title="Rooted in Kaduna South"
+                            data-hero-sub="Philanthropist • Community Patron"
+                        >
+                            Traditional
+                        </button>
+                        <button
+                            type="button"
+                            class="sg-switcher-pill"
+                            data-hero-portrait="{{ asset('assets/images/shugaba/photos/cpso-president-tinubu.jpg') }}"
+                            data-hero-title="Executive Security Command"
+                            data-hero-sub="On Duty With President Bola Tinubu"
+                        >
+                            On Duty
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    {{-- =====================================================================
+         OVERLAPPING IMPACT METRICS BAR
+    ====================================================================== --}}
+    <div class="sg-stats-wrap">
+        <div class="sg-container">
+            <div class="sg-stats-grid sg-reveal">
+                @foreach ([1, 2, 3, 4] as $n)
+                    <div class="sg-stat-item">
+                        <div class="sg-stat-num">{{ $settings["stat_{$n}_num"] }}<span>{{ $settings["stat_{$n}_suffix"] }}</span></div>
+                        <div class="sg-stat-label">{{ $settings["stat_{$n}_label"] }}</div>
+                        <p class="sg-stat-desc">{{ $settings["stat_{$n}_desc"] }}</p>
+                    </div>
+                @endforeach
+            </div>
+        </div>
+    </div>
+
+    {{-- =====================================================================
+         EXECUTIVE BIOGRAPHY PREVIEW
+    ====================================================================== --}}
+    <section class="sg-section">
+        <div class="sg-container">
+            <div class="sg-bio-grid sg-reveal">
+                <div class="sg-bio-media sg-bio-collage">
+                    <span class="sg-collage-corner sg-collage-corner-tl" aria-hidden="true"></span>
+                    <span class="sg-collage-corner sg-collage-corner-br" aria-hidden="true"></span>
+
+                    <div class="sg-bio-photo-card sg-collage-main">
+                        <img
+                            src="{{ asset('assets/images/shugaba/photos/cpso-president-tinubu.jpg') }}"
+                            alt="CP Usman Musa Shugaba on Presidential Security Duty with President Bola Ahmed Tinubu"
+                            class="sg-photo-hq sg-fit-top"
+                            loading="lazy"
+                            decoding="async"
+                        >
+                    </div>
+
+                    <div class="sg-collage-inset">
+                        <img
+                            src="{{ asset('assets/images/shugaba/photos/rank-decoration-ceremony.jpg') }}"
+                            alt="Rank Decoration Ceremony at the State House"
+                            class="sg-photo-hq sg-fit-top"
+                            loading="lazy"
+                            decoding="async"
+                        >
+                        <span class="sg-collage-inset-cap">State House Rank Decoration</span>
+                    </div>
+
+                    <div class="sg-bio-float-card">
+                        <div class="sg-bio-float-year">Since 2002</div>
+                        <p class="sg-bio-float-text">Over two decades of unbroken duty across state commands, international peacekeeping, and presidential security.</p>
+                    </div>
+                </div>
+
+                <div>
+                    <span class="sg-eyebrow">Biography &amp; Leadership</span>
+                    <h2 class="sg-heading">{{ $settings['bio_heading'] }}</h2>
+                    <p class="sg-lead" style="margin-bottom:18px;">
+                        {{ $settings['bio_lead'] }}
+                    </p>
+                    <p style="color:var(--ink-secondary);line-height:1.82;">
+                        {{ $settings['bio_body'] }}
+                    </p>
+
+                    <div class="sg-bio-highlights">
+                        <div class="sg-bio-pill">
+                            <div class="sg-bio-pill-k">Current Rank</div>
+                            <p class="sg-bio-pill-v">Commissioner of Police (CP)</p>
+                        </div>
+                        <div class="sg-bio-pill">
+                            <div class="sg-bio-pill-k">Origin</div>
+                            <p class="sg-bio-pill-v">Kaduna South, Kaduna State</p>
+                        </div>
+                        <div class="sg-bio-pill">
+                            <div class="sg-bio-pill-k">Academic Background</div>
+                            <p class="sg-bio-pill-v">B.Sc. Criminology &bull; ND Crime Mgmt</p>
+                        </div>
+                        <div class="sg-bio-pill">
+                            <div class="sg-bio-pill-k">Presidential Role</div>
+                            <p class="sg-bio-pill-v">Chief Personal Security Officer</p>
+                        </div>
+                    </div>
+
+                    <a href="{{ route('about') }}" class="sg-btn sg-btn-primary">
+                        Read Full Biography
+                        <svg class="arrow-shift" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    {{-- =====================================================================
+         FOUR PILLARS OF SERVICE & LEADERSHIP
+    ====================================================================== --}}
+    <section class="sg-section sg-bg-tint">
+        <div class="sg-container">
+            <div class="sg-section-head-center sg-reveal">
+                <span class="sg-eyebrow sg-eyebrow-center">Mandates &amp; Focus Areas</span>
+                <h2 class="sg-heading">Four Pillars of Service to Nation &amp; Community</h2>
+                <p class="sg-lead">
+                    Balancing strategic executive security responsibilities with deeply rooted humanitarian investments that uplift families and strengthen civic trust.
+                </p>
+            </div>
+
+            <div class="sg-pillars-grid">
+                <article class="sg-pillar-card sg-reveal">
+                    <div class="sg-pillar-icon">
+                        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    </div>
+                    <div class="sg-pillar-num">Pillar 01</div>
+                    <h3 class="sg-pillar-title">Presidential &amp; Executive Security</h3>
+                    <p class="sg-pillar-text">
+                        Directing presidential close protection as CPSO to President Bola Ahmed Tinubu, building on ADC service to former IGP Muhammad Dahiru Abubakar, First Lady Aisha Buhari, and the Governors of Nasarawa and Kogi States.
+                    </p>
+                </article>
+
+                <article class="sg-pillar-card sg-reveal">
+                    <div class="sg-pillar-icon">
+                        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                    </div>
+                    <div class="sg-pillar-num">Pillar 02</div>
+                    <h3 class="sg-pillar-title">National Security &amp; Peacekeeping</h3>
+                    <p class="sg-pillar-text">
+                        Field-tested operational command across UN peacekeeping in Liberia, MOPOL Lagos (2012), Joint Task Force operations in Maiduguri and Kano, and Special Task Force Sector Command in Jos (2013).
+                    </p>
+                </article>
+
+                <article class="sg-pillar-card sg-reveal">
+                    <div class="sg-pillar-icon">
+                        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                    </div>
+                    <div class="sg-pillar-num">Pillar 03</div>
+                    <h3 class="sg-pillar-title">Free Education &amp; Orphan Welfare</h3>
+                    <p class="sg-pillar-text">
+                        Founder of an orphan school educating over 3,000 orphans and disadvantaged children tuition-free, complemented by academic scholarships and Ramadan &amp; Christmas food relief.
+                    </p>
+                </article>
+
+                <article class="sg-pillar-card sg-reveal">
+                    <div class="sg-pillar-icon">
+                        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                    </div>
+                    <div class="sg-pillar-num">Pillar 04</div>
+                    <h3 class="sg-pillar-title">Community Infrastructure &amp; Youth</h3>
+                    <p class="sg-pillar-text">
+                        Over 45 community boreholes, mosque construction &amp; renovation, solar cemetery lighting, SME capital grants for women and youth, uniformed service placements, and international football sponsorships.
+                    </p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    {{-- =====================================================================
+         SIGNATURE STATESMAN QUOTE BAND (#030163)
+    ====================================================================== --}}
+    <section class="sg-quote-band">
+        <div class="sg-container sg-reveal">
+            <div class="sg-quote-mark" aria-hidden="true">&ldquo;</div>
+            <blockquote class="sg-quote-text">
+                {{ $settings['quote_text'] }}
+            </blockquote>
+            <div class="sg-quote-author">&mdash; {{ $settings['quote_author'] }}</div>
+        </div>
+    </section>
+
+    {{-- =====================================================================
+         FEATURED PHILANTHROPY & INITIATIVES
+    ====================================================================== --}}
+    <section class="sg-section">
+        <div class="sg-container">
+            <div class="sg-section-head-split sg-reveal">
+                <div>
+                    <span class="sg-eyebrow">Humanitarian Footprint</span>
+                    <h2 class="sg-heading" style="margin-bottom:8px;">Initiatives Transforming Communities</h2>
+                    <p class="sg-lead">Targeted grassroots programmes delivering education, clean water, safety, and opportunity across Kaduna and Abuja.</p>
+                </div>
+                <a href="{{ route('initiatives') }}" class="sg-btn sg-btn-outline-brand">
+                    View All Initiatives
+                    <svg class="arrow-shift" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
+                </a>
+            </div>
+
+            <div class="sg-cards-grid-3">
+                @foreach ($featuredInitiatives as $init)
+                    <article class="sg-initiative-card sg-reveal">
+                        <div class="sg-card-media {{ ($init['fit'] ?? 'center') === 'contain' ? 'sg-card-media-contain' : '' }}">
+                            <img src="{{ asset($init['image']) }}" alt="{{ $init['title'] }}" class="sg-photo-hq sg-fit-{{ $init['fit'] ?? 'center' }}" loading="lazy" decoding="async">
+                            <span class="sg-card-tag">{{ $init['category_label'] }}</span>
+                        </div>
+                        <div class="sg-card-body">
+                            <div class="sg-card-meta"><span>{{ $init['location'] }}</span><span>&bull;</span><span>{{ $init['impact'] }}</span></div>
+                            <h3 class="sg-card-title">{{ $init['title'] }}</h3>
+                            <p class="sg-card-excerpt">{{ $init['summary'] }}</p>
+                            <div class="sg-card-footer-row">
+                                <a href="{{ route('initiatives', ['item' => $init['id']]) }}" class="sg-card-link">Explore Initiative &rarr;</a>
+                                <button type="button" class="sg-share-trigger" data-share-title="{{ $init['title'] }} — CP Usman Musa Shugaba" data-share-text="{{ $init['summary'] }}" data-share-url="{{ route('initiatives', ['item' => $init['id']]) }}" aria-label="Share {{ $init['title'] }}">
+                                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+                                    <span>Share</span>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                @endforeach
+            </div>
+        </div>
+    </section>
+
+    {{-- =====================================================================
+         AWARDS & RECOGNITIONS SHOWCASE CAROUSEL (#030163)
+    ====================================================================== --}}
+    <section id="awards" class="sg-section sg-bg-tint">
+        <div class="sg-container">
+            <div class="sg-section-head-center sg-reveal">
+                <span class="sg-eyebrow sg-eyebrow-center">Honours &amp; Accolades</span>
+                <h2 class="sg-heading">Awards &amp; Recognitions</h2>
+                <p class="sg-lead">
+                    A window into the commendations, service honours, and community recognitions bestowed upon CP Usman Musa Shugaba.
+                </p>
+            </div>
+
+            <div class="sg-awards-shell sg-reveal">
+                <button id="sg-awards-prev" type="button" class="sg-carousel-btn" aria-label="Previous awards">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+                </button>
+
+                <div class="sg-awards-viewport">
+                    <div id="sg-awards-track" class="sg-awards-track">
+                        @foreach ($awards as $award)
+                            <article
+                                class="sg-award-card"
+                                tabindex="0"
+                                role="button"
+                                aria-label="View citation for {{ $award['title'] }}"
+                                data-category="{{ $award['category'] }}"
+                                data-year="{{ $award['year'] }}"
+                                data-title="{{ $award['title'] }}"
+                                data-issuer="{{ $award['issuer'] }}"
+                                data-citation="{{ $award['citation'] }}"
+                                data-image="{{ asset($award['image']) }}"
+                            >
+                                <div class="sg-award-top">
+                                    <span class="sg-award-cat">{{ $award['category'] }}</span>
+                                    <span class="sg-award-year">{{ $award['year'] }}</span>
+                                </div>
+
+                                <div class="sg-award-stage">
+                                    <img src="{{ asset($award['image']) }}" alt="{{ $award['title'] }}" class="sg-award-plaque">
+                                </div>
+
+                                <h3 class="sg-award-title">{{ $award['title'] }}</h3>
+                                <p class="sg-award-issuer">{{ $award['issuer'] }}</p>
+                                <span class="sg-award-inspect">View Citation &rarr;</span>
+                            </article>
+                        @endforeach
+                    </div>
+                </div>
+
+                <button id="sg-awards-next" type="button" class="sg-carousel-btn" aria-label="Next awards">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+                </button>
+            </div>
+
+            <div id="sg-awards-dots" class="sg-awards-dots" aria-label="Award slides">
+                @foreach ($awards as $idx => $award)
+                    <button type="button" class="sg-award-dot {{ $idx === 0 ? 'active' : '' }}" aria-label="Go to award {{ $idx + 1 }}"></button>
+                @endforeach
+            </div>
+        </div>
+
+        {{-- Award Citation Lightbox Modal --}}
+        <div id="sg-award-lightbox" class="sg-award-lightbox" role="dialog" aria-modal="true" aria-labelledby="sg-lb-title">
+            <div class="sg-award-lightbox-card">
+                <button id="sg-lb-close" type="button" class="sg-modal-close" aria-label="Close citation" style="background:rgba(3,1,99,0.92);">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                </button>
+                <div class="sg-award-lightbox-stage">
+                    <img id="sg-lb-img" src="" alt="">
+                </div>
+                <div class="sg-award-lightbox-body">
+                    <div id="sg-lb-cat" class="sg-eyebrow" style="margin-bottom:10px;"></div>
+                    <h3 id="sg-lb-title" class="sg-heading" style="font-size:1.85rem;margin-bottom:8px;"></h3>
+                    <p id="sg-lb-issuer" style="font-size:0.86rem;font-weight:700;color:var(--gold);margin-bottom:18px;"></p>
+                    <p id="sg-lb-desc" style="color:var(--ink-secondary);line-height:1.82;margin:0;"></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    {{-- =====================================================================
+         CAREER MILESTONES PREVIEW
+    ====================================================================== --}}
+    <section class="sg-section">
+        <div class="sg-container">
+            <div class="sg-section-head-split sg-reveal">
+                <div>
+                    <span class="sg-eyebrow">Distinguished Record</span>
+                    <h2 class="sg-heading" style="margin-bottom:8px;">Key Career Milestones</h2>
+                    <p class="sg-lead">A steady progression through operational command, international peacekeeping, and executive protection leadership.</p>
+                </div>
+                <a href="{{ route('about') }}#timeline" class="sg-btn sg-btn-outline-brand">
+                    Full Chronology &rarr;
+                </a>
+            </div>
+
+            <div class="sg-timeline sg-reveal">
+                <div class="sg-timeline-item">
+                    <span class="sg-timeline-dot"></span>
+                    <span class="sg-timeline-period">Present Leadership</span>
+                    <h3 class="sg-timeline-role">Commissioner of Police &amp; Chief Personal Security Officer (CPSO)</h3>
+                    <div class="sg-timeline-org">The Presidency, Federal Republic of Nigeria</div>
+                    <p class="sg-timeline-desc">Directing presidential close-protection architecture for President Bola Ahmed Tinubu with publicly commended discipline, professionalism, and loyalty.</p>
+                </div>
+
+                <div class="sg-timeline-item">
+                    <span class="sg-timeline-dot"></span>
+                    <span class="sg-timeline-period">Executive Protection</span>
+                    <h3 class="sg-timeline-role">ADC to the First Lady, Former IGP &amp; State Governors</h3>
+                    <div class="sg-timeline-org">First Lady Aisha Buhari &bull; Kogi State &bull; Former IGP M. D. Abubakar &bull; Nasarawa State (2008–2011)</div>
+                    <p class="sg-timeline-desc">Trusted across multiple administrations to coordinate executive protection for First Lady Aisha Muhammadu Buhari (decorated ACP in June 2022), Governor Yahaya Bello, former IGP Muhammad Dahiru Abubakar, and late Governor Aliyu Akwe Doma.</p>
+                </div>
+
+                <div class="sg-timeline-item">
+                    <span class="sg-timeline-dot"></span>
+                    <span class="sg-timeline-period">2002 &ndash; 2013 • Field &amp; International Command</span>
+                    <h3 class="sg-timeline-role">Police Academy Wudil, UN Peacekeeping, MOPOL Lagos, JTF &amp; STF Jos</h3>
+                    <div class="sg-timeline-org">Liberia &bull; Lagos (2012) &bull; Maiduguri &bull; Kano &bull; Jos (2013) &bull; Bauchi &amp; Nasarawa Commands</div>
+                    <p class="sg-timeline-desc">Enlisted at Nigeria Police Academy Wudil (Aug 15, 2002; Inspector 2003); served in Lafia Crime 'A', Bauchi CID, UN peacekeeping in Liberia, MOPOL Lagos Unit Commander (2012), JTF Maiduguri &amp; Kano, and STF Sector Commander in Jos (2013).</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    {{-- =====================================================================
+         BULLETIN & DISPATCHES PREVIEW
+    ====================================================================== --}}
+    <section class="sg-section sg-bg-tint">
+        <div class="sg-container">
+            <div class="sg-section-head-split sg-reveal">
+                <div>
+                    <span class="sg-eyebrow">Shugaba Bulletin</span>
+                    <h2 class="sg-heading" style="margin-bottom:8px;">Dispatches, Reflections &amp; News</h2>
+                    <p class="sg-lead">Stories of community progress, public service principles, and humanitarian outreach.</p>
+                </div>
+                <a href="{{ route('bulletin') }}" class="sg-btn sg-btn-outline-brand">
+                    Read Bulletin &rarr;
+                </a>
+            </div>
+
+            <div class="sg-cards-grid-3">
+                @foreach ($featuredDispatches as $disp)
+                    <article class="sg-initiative-card sg-reveal">
+                        <div class="sg-card-media {{ ($disp['fit'] ?? 'center') === 'contain' ? 'sg-card-media-contain' : '' }}">
+                            <img src="{{ asset($disp['image']) }}" alt="{{ $disp['title'] }}" class="sg-photo-hq sg-fit-{{ $disp['fit'] ?? 'center' }}" loading="lazy" decoding="async">
+                            <span class="sg-card-tag">{{ $disp['category'] }}</span>
+                        </div>
+                        <div class="sg-card-body">
+                            <div class="sg-card-meta"><span>{{ $disp['date_label'] }}</span><span>&bull;</span><span>{{ $disp['read_time'] }}</span></div>
+                            <h3 class="sg-card-title">{{ $disp['title'] }}</h3>
+                            <p class="sg-card-excerpt">{{ $disp['excerpt'] }}</p>
+                            <div class="sg-card-footer-row">
+                                <a href="{{ route('bulletin', ['dispatch' => $disp['id']]) }}" class="sg-card-link">Read Dispatch &rarr;</a>
+                                <button type="button" class="sg-share-trigger" data-share-title="{{ $disp['title'] }}" data-share-text="{{ $disp['excerpt'] }}" data-share-url="{{ route('bulletin', ['dispatch' => $disp['id']]) }}" aria-label="Share {{ $disp['title'] }}">
+                                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+                                    <span>Share</span>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                @endforeach
+            </div>
+        </div>
+    </section>
+
+    {{-- =====================================================================
+         VISUAL JOURNEY OF LEADERSHIP — INTERACTIVE GALLERY (#030163)
+    ====================================================================== --}}
+    <section id="gallery" class="sg-section sg-gallery-section">
+        <div class="sg-container">
+            <div class="sg-section-head-center sg-reveal" style="margin-bottom:36px;">
+                <span class="sg-eyebrow sg-eyebrow-center">Visual Archive</span>
+                <h2 class="sg-heading">Visual Journey of Leadership</h2>
+                <div class="sg-gallery-rule" aria-hidden="true"></div>
+                <p class="sg-lead">
+                    Moments across executive security service, community outreach, education, and national leadership.
+                </p>
+            </div>
+
+            <div id="sg-gallery-filters" class="sg-gallery-filters sg-reveal" role="tablist" aria-label="Filter gallery moments">
+                <button type="button" class="sg-filter-btn active" data-gallery-filter="all">All Moments</button>
+                <button type="button" class="sg-filter-btn" data-gallery-filter="executive">Executive Service</button>
+                <button type="button" class="sg-filter-btn" data-gallery-filter="community">Community Outreach</button>
+                <button type="button" class="sg-filter-btn" data-gallery-filter="education">Education &amp; Youth</button>
+            </div>
+
+            <div class="sg-gallery-shell sg-reveal">
+                <button id="sg-gallery-prev" type="button" class="sg-gallery-arrow sg-gallery-arrow-prev" aria-label="Previous gallery photos">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+                </button>
+
+                <div class="sg-gallery-viewport">
+                    <div id="sg-gallery-track" class="sg-gallery-track">
+                        @foreach ($gallery as $index => $photo)
+                            <figure
+                                class="sg-gallery-item {{ ($photo['fit'] ?? 'center') === 'contain' ? 'is-contain' : '' }}"
+                                tabindex="0"
+                                role="button"
+                                aria-label="Inspect {{ $photo['title'] }}"
+                                data-category="{{ $photo['category'] }}"
+                                data-category-label="{{ $photo['category_label'] }}"
+                                data-location="{{ $photo['location'] }}"
+                                data-title="{{ $photo['title'] }}"
+                                data-caption="{{ $photo['caption'] }}"
+                                data-image="{{ asset($photo['image']) }}"
+                            >
+                                <img
+                                    src="{{ asset($photo['image']) }}"
+                                    alt="{{ $photo['title'] }}"
+                                    class="sg-gallery-img sg-photo-hq sg-fit-{{ $photo['fit'] ?? 'center' }}"
+                                    loading="lazy"
+                                    decoding="async"
+                                >
+                                <span class="sg-gallery-badge">{{ $photo['category_label'] }}</span>
+                                <span class="sg-gallery-zoom" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
                                 </span>
-                                </span>
-                            </h1>
-                            <p class="disc tmp-scroll-trigger tmp-fade-in animation-order-3"> 
-                                Usman Musa Shugaba (born January 4, 1981) is a Commissioner of Police in Nigeria. 
-                                He has held various positions including Aide-de-Camp (ADC)
-                            </p>
-                            <div class="button-area-banner-one tmp-scroll-trigger tmp-fade-in animation-order-4">
-                                <a class="tmp-btn hover-icon-reverse radius-round" href="{{ route('about') }}">
-                                    <span class="icon-reverse-wrapper">
-                                        <span class="btn-text">View Biography</span>
-                                    <span class="btn-icon"><i class="fa-sharp fa-regular fa-arrow-right"></i></span>
-                                    <span class="btn-icon"><i class="fa-sharp fa-regular fa-arrow-right"></i></span>
-                                    </span>
-                                </a>
-                            </div>
-                        </div>
+                                <figcaption class="sg-gallery-overlay">
+                                    <span class="sg-gallery-loc">{{ $photo['location'] }}</span>
+                                    <h3 class="sg-gallery-caption-title">{{ $photo['title'] }}</h3>
+                                </figcaption>
+                            </figure>
+                        @endforeach
                     </div>
                 </div>
+
+                <button id="sg-gallery-next" type="button" class="sg-gallery-arrow sg-gallery-arrow-next" aria-label="Next gallery photos">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+                </button>
+            </div>
+
+            <div id="sg-gallery-dots" class="sg-awards-dots" aria-label="Gallery slides"></div>
+
+            <div style="text-align:center;margin-top:34px;">
+                <a href="{{ route('bulletin') }}" class="sg-btn sg-btn-outline-brand">
+                    View More Highlights
+                    <svg class="arrow-shift" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
+                </a>
             </div>
         </div>
-    </div>
-    <!-- tmp banner area end -->
 
-
-    <!-- Tpm Service Area Start -->
-    <section class="service-area tmp-section-gap">
-        <div class="container">
-            <div class="row justify-content-center">
-                <div class="col-lg-3 col-md-4 col-sm-6">
-                    <div class="service-card-v1 tmp-scroll-trigger tmp-fade-in animation-order-1 tmp-link-animation">
-                        <div class="service-card-icon">
-                            <i class="fa-light fa-pen-ruler"></i>
-                        </div>
-                        <h4 class="service-title"><a href="service-details.html">Web Design</a></h4>
-                        <p class="service-para">120 Projects</p>
-                    </div>
+        {{-- Full-Screen Gallery Lightbox --}}
+        <div id="sg-gallery-lightbox" class="sg-gallery-lightbox" role="dialog" aria-modal="true" aria-labelledby="sg-glb-title">
+            <button id="sg-glb-close" type="button" class="sg-glb-close" aria-label="Close gallery viewer">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </button>
+            <button id="sg-glb-prev" type="button" class="sg-glb-nav sg-glb-prev" aria-label="Previous image">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <div class="sg-glb-frame">
+                <div class="sg-glb-media">
+                    <img id="sg-glb-img" src="" alt="">
                 </div>
-                <div class="col-lg-3 col-md-4 col-sm-6">
-                    <div class="service-card-v1 tmp-scroll-trigger tmp-fade-in animation-order-2 tmp-link-animation">
-                        <div class="service-card-icon">
-                            <i class="fa-light fa-bezier-curve"></i>
-                        </div>
-                        <h4 class="service-title"><a href="service-details.html">Ui/Ux Design</a></h4>
-                        <p class="service-para">241 Projects</p>
+                <div class="sg-glb-info">
+                    <div class="sg-glb-meta">
+                        <span id="sg-glb-cat" class="sg-glb-tag"></span>
+                        <span id="sg-glb-loc" style="color:rgba(255,255,255,0.72);font-size:0.84rem;"></span>
+                        <span id="sg-glb-count" class="sg-glb-counter"></span>
                     </div>
-                </div>
-                <div class="col-lg-3 col-md-4 col-sm-6">
-                    <div class="service-card-v1 tmp-scroll-trigger tmp-fade-in animation-order-3 tmp-link-animation">
-                        <div class="service-card-icon">
-                            <i class="fa-light fa-lightbulb"></i>
-                        </div>
-                        <h4 class="service-title"><a href="service-details.html">Web Research</a></h4>
-                        <p class="service-para">240 Projects</p>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-4 col-sm-6">
-                    <div class="service-card-v1 tmp-scroll-trigger tmp-fade-in animation-order-4 tmp-link-animation">
-                        <div class="service-card-icon">
-                            <i class="fa-light fa-envelope"></i>
-                        </div>
-                        <h4 class="service-title"><a href="service-details.html">Marketing</a></h4>
-                        <p class="service-para">331 Prodect</p>
-                    </div>
+                    <h3 id="sg-glb-title" class="sg-heading sg-heading-light" style="font-size:1.75rem;margin-bottom:8px;"></h3>
+                    <p id="sg-glb-caption" style="color:rgba(255,255,255,0.8);font-size:0.94rem;margin:0;"></p>
                 </div>
             </div>
+            <button id="sg-glb-next" type="button" class="sg-glb-nav sg-glb-next" aria-label="Next image">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
         </div>
     </section>
-    <!-- Tpm Service Area End -->
-
-
-    <!-- Tpm Counter Area Start -->
-    <section class="counter-area">
-        <div class="container">
-            <div class="row g-5">
-                <div class="col-12 col-lg-6 col-xl-6 col-xxl-6">
-                    <div class="year-of-expariance-wrapper bg-blur-style-one tmp-scroll-trigger tmp-fade-in animation-order-1">
-                        <div class="year-expariance-wrap">
-                            <!-- <h2 class="year-number"><span class="counter">25 </span> </h2> -->
-                            <h2 class="counter year-number"><span class="odometer" data-count="25">00</span>
-                            </h2>
-                            <h3 class="year-title">Years Of <br> experience</h3>
-                        </div>
-                        <p class="year-para">Business consulting consultants provide expert advice and guida the a
-                            businesses to help theme their performance efficiency</p>
-                    </div>
-                </div>
-                <div class="col-12 col-lg-6 col-xl-6 col-xxl-6">
-                    <div class="counter-area-right-content">
-                        <div class="row g-5">
-                            <div class="col-lg-6 col-sm-6 col-12">
-                                <div class="counter-card tmponhover tmp-scroll-trigger tmp-fade-in animation-order-1">
-                                    <h3 class="counter counter-title"><span class="odometer" data-count="20">00</span>k+
-                                    </h3>
-                                    <p class="counter-para">Our Project Complete</p>
-                                </div>
-                            </div>
-                            <div class="col-lg-6 col-sm-6 col-12">
-                                <div class="counter-card tmponhover tmp-scroll-trigger tmp-fade-in animation-order-2">
-                                    <h3 class="counter counter-title"><span class="odometer" data-count="10">00</span>k+
-                                    </h3>
-                                    <p class="counter-para">Our Natural Products</p>
-                                </div>
-                            </div>
-                            <div class="col-lg-6 col-sm-6 col-12">
-                                <div class="counter-card tmponhover tmp-scroll-trigger tmp-fade-in animation-order-3">
-                                    <h3 class="counter counter-title"><span class="odometer" data-count="200">00</span>+
-                                    </h3>
-                                    <p class="counter-para">Clients Reviews</p>
-                                </div>
-                            </div>
-                            <div class="col-lg-6 col-sm-6 col-12">
-                                <div class="counter-card tmponhover tmp-scroll-trigger tmp-fade-in animation-order-4">
-                                    <h3 class="counter counter-title"><span class="odometer" data-count="1000">00</span>+
-                                    </h3>
-                                    <p class="counter-para">our Satisfied Clientd</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- Tpm Counter Area End -->
-    <!-- tmp skill area start -->
-    <div class="tmp-skill-area tmp-section-gapTop">
-        <div class="container">
-            <div class="row g-5">
-                <div class="col-lg-6">
-                    <div class="progress-wrapper">
-                        <div class="content">
-                            <h2 class="custom-title mb--30 tmp-scroll-trigger tmp-fade-in animation-order-1">
-                                Design Skill <span><img src="assets/images/custom-line/custom-line.png" alt="custom-line"></span>
-                            </h2>
-                            <!-- Start Single Progress Charts -->
-                            <div class="progress-charts">
-                                <h6 class="heading heading-h6">
-                                    PHOTOSHOT</h6>
-                                <div class="progress">
-                                    <div class="progress-bar wow fadeInLeft" data-wow-duration="0.5s" data-wow-delay=".3s" role="progressbar" style="width: 100%; visibility: visible; animation-duration: 0.5s; animation-delay: 0.3s; animation-name: fadeInLeft;" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
-                                        <span class="percent-label">100%</span>
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- End Single Progress Charts -->
-
-                            <!-- Start Single Progress Charts -->
-                            <div class="progress-charts">
-                                <h6 class="heading heading-h6">
-                                    FIGMA</h6>
-                                <div class="progress">
-                                    <div class="progress-bar wow fadeInLeft" data-wow-duration="0.6s" data-wow-delay=".4s" role="progressbar" style="width: 95%; visibility: visible; animation-duration: 0.6s; animation-delay: 0.4s; animation-name: fadeInLeft;" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
-                                        <span class="percent-label">95%</span>
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- End Single Progress Charts -->
-
-                            <!-- Start Single Progress Charts -->
-                            <div class="progress-charts">
-                                <h6 class="heading heading-h6">
-                                    ADOBE XD</h6>
-                                <div class="progress">
-                                    <div class="progress-bar wow fadeInLeft" data-wow-duration="0.7s" data-wow-delay=".5s" role="progressbar" style="width: 60%; visibility: visible; animation-duration: 0.7s; animation-delay: 0.5s; animation-name: fadeInLeft;" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
-                                        <span class="percent-label">60%</span>
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- End Single Progress Charts -->
-
-                            <!-- Start Single Progress Charts -->
-                            <div class="progress-charts">
-                                <h6 class="heading heading-h6">
-                                    ADOBE ILLUSTRATOR</h6>
-                                <div class="progress">
-                                    <div class="progress-bar wow fadeInLeft" data-wow-duration="0.8s" data-wow-delay=".6s" role="progressbar" style="width: 70%; visibility: visible; animation-duration: 0.8s; animation-delay: 0.6s; animation-name: fadeInLeft;" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
-                                        <span class="percent-label">70%</span>
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- End Single Progress Charts -->
-
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-6">
-                    <div class="progress-wrapper">
-                        <div class="content">
-                            <h2 class="custom-title mb--30 tmp-scroll-trigger tmp-fade-in animation-order-1">
-                                Development Skill <span><img src="assets/images/custom-line/custom-line.png" alt="custom-line"></span>
-                            </h2>
-                            <!-- Start Single Progress Charts -->
-                            <div class="progress-charts">
-                                <h6 class="heading heading-h6">
-                                    PHOTOSHOT</h6>
-                                <div class="progress">
-                                    <div class="progress-bar wow fadeInLeft" data-wow-duration="0.5s" data-wow-delay=".3s" role="progressbar" style="width: 100%; visibility: visible; animation-duration: 0.5s; animation-delay: 0.3s; animation-name: fadeInLeft;" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
-                                        <span class="percent-label">100%</span>
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- End Single Progress Charts -->
-
-                            <!-- Start Single Progress Charts -->
-                            <div class="progress-charts">
-                                <h6 class="heading heading-h6">
-                                    FIGMA</h6>
-                                <div class="progress">
-                                    <div class="progress-bar wow fadeInLeft" data-wow-duration="0.6s" data-wow-delay=".4s" role="progressbar" style="width: 95%; visibility: visible; animation-duration: 0.6s; animation-delay: 0.4s; animation-name: fadeInLeft;" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
-                                        <span class="percent-label">95%</span>
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- End Single Progress Charts -->
-
-                            <!-- Start Single Progress Charts -->
-                            <div class="progress-charts">
-                                <h6 class="heading heading-h6">
-                                    ADOBE XD</h6>
-                                <div class="progress">
-                                    <div class="progress-bar wow fadeInLeft" data-wow-duration="0.7s" data-wow-delay=".5s" role="progressbar" style="width: 60%; visibility: visible; animation-duration: 0.7s; animation-delay: 0.5s; animation-name: fadeInLeft;" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
-                                        <span class="percent-label">60%</span>
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- End Single Progress Charts -->
-
-                            <!-- Start Single Progress Charts -->
-                            <div class="progress-charts">
-                                <h6 class="heading heading-h6">
-                                    ADOBE ILLUSTRATOR</h6>
-                                <div class="progress">
-                                    <div class="progress-bar wow fadeInLeft" data-wow-duration="0.8s" data-wow-delay=".6s" role="progressbar" style="width: 70%; visibility: visible; animation-duration: 0.8s; animation-delay: 0.6s; animation-name: fadeInLeft;" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
-                                        <span class="percent-label">70%</span>
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- End Single Progress Charts -->
-
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- tmp skill area end -->
-    <!-- Tpm Latest Service Area Start -->
-    <section class="latest-service-area tmp-section-gapTop">
-        <div class="container">
-            <div class="section-head mb--50">
-                <div class="section-sub-title center-title tmp-scroll-trigger tmp-fade-in animation-order-1">
-                    <span class="subtitle">Latest Service</span>
-                </div>
-                <h2 class="title split-collab tmp-scroll-trigger tmp-fade-in animation-order-2">Inspiring The World One
-                    <br> Project
-                </h2>
-                <p class="description section-sm tmp-scroll-trigger tmp-fade-in animation-order-3"> Business consulting
-                    consultants provide expert advice and guida
-                    businesses to help them improve their performance, efficiency, and organizational </p>
-            </div>
-            <div class="row">
-                <div class="col-lg-6">
-                    <div class="service-card-v2 tmponhover tmp-scroll-trigger tmp-fade-in animation-order-1">
-                        <h2 class="service-card-num"><span>01.</span>A Portfolio of Creativity</h2>
-                        <p class="service-para">Business consulting consultants provide expert advice and guida the a
-                            businesses to help theme their performance efficiency</p>
-                    </div>
-                    <div class="service-card-v2 tmponhover tmp-scroll-trigger tmp-fade-in animation-order-2">
-                        <h2 class="service-card-num"><span>02.</span>My Portfolio of Innovation</h2>
-                        <p class="service-para">My work is driven by the belief that thoughtful design and strategic planning can empower brands, transform businesses</p>
-                    </div>
-                    <div class="service-card-v2 tmponhover tmp-scroll-trigger tmp-fade-in animation-order-3">
-                        <h2 class="service-card-num"><span>03.</span>A Showcase of My Projects</h2>
-                        <p class="service-para">In this portfolio, you’ll find a curated selection of projects that highlight my skills in [Main Areas, e.g., responsive web design</p>
-                    </div>
-                </div>
-                <div class="col-lg-6">
-                    <div class="service-card-user-image">
-                        <img class="tmp-scroll-trigger tmp-zoom-in animation-order-1" src="assets/images/services/latest-services-user-image-white.png" alt="latest-user-image">
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- Tpm Latest Service Area End -->
-
-    <!-- Tpm Education Experience Area Start -->
-    <section class="education-experience tmp-section-gapTop">
-        <div class="container">
-            <div class="section-head mb--50">
-                <div class="section-sub-title center-title tmp-scroll-trigger tmp-fade-in animation-order-1">
-                    <span class="subtitle">Education & Experience</span>
-                </div>
-                <h2 class="title split-collab tmp-scroll-trigger tmp-fade-in animation-order-2">Empowering Creativity
-                    <br> through
-                </h2>
-                <p class="description section-sm tmp-scroll-trigger tmp-fade-in animation-order-3">Business consulting
-                    consultants provide expert advice and guida
-                    businesses to help them improve their performance, efficiency, and organizational</p>
-            </div>
-            <h2 class="custom-title mb-32 tmp-scroll-trigger tmp-fade-in animation-order-1">Education <span><img
-                        src="assets/images/custom-line/custom-line.png" alt="custom-line"></span>
-            </h2>
-            <div class="row g-5">
-                <div class="col-lg-6 col-sm-6">
-                    <div class="education-experience-card tmponhover tmp-scroll-trigger tmp-fade-in animation-order-1">
-                        <h4 class="edu-sub-title">Trainer Marketing</h4>
-                        <h2 class="edu-title">2005-2009</h2>
-                        <p class="edu-para">A personal portfolio is a curated collection of an individual's professional
-                            work, showcasing their skills, experience A personal portfolio.</p>
-                    </div>
-                </div>
-                <div class="col-lg-6 col-sm-6">
-                    <div class="education-experience-card tmponhover tmp-scroll-trigger tmp-fade-in animation-order-2">
-                        <h4 class="edu-sub-title">Assistant Director</h4>
-                        <h2 class="edu-title">2010-2014</h2>
-                        <p class="edu-para">Each project here showcases my commitment to excellence and adaptability, tailored to meet each client’s unique needs.</p>
-                    </div>
-                </div>
-                <div class="col-lg-6 col-sm-6">
-                    <div class="education-experience-card tmponhover tmp-scroll-trigger tmp-fade-in animation-order-3">
-                        <h4 class="edu-sub-title">Design Assistant</h4>
-                        <h2 class="edu-title">2008-2012</h2>
-                        <p class="edu-para">I’ve had the privilege of working with various clients, from startups to established companies, helping bring their visions to life.</p>
-                    </div>
-                </div>
-                <div class="col-lg-6 col-sm-6">
-                    <div class="education-experience-card tmponhover tmp-scroll-trigger tmp-fade-in animation-order-4">
-                        <h4 class="edu-sub-title">Design Assistant</h4>
-                        <h2 class="edu-title">2008-2012</h2>
-                        <p class="edu-para">Each project here showcases my commitment to excellence and adaptability, tailored to meet each client’s unique needs a personal.</p>
-                    </div>
-                </div>
-            </div>
-            <div class="experiences-wrapper">
-                <div class="row">
-                    <div class="col-lg-6">
-                        <div class="experiences-wrap-left-content">
-                            <h2 class="custom-title mb-32 tmp-scroll-trigger tmp-fade-in animation-order-1">Experiences <span><img
-                            src="assets/images/custom-line/custom-line.png" alt="custom-line"></span></h2>
-
-                            <div class="experience-content tmp-scroll-trigger tmp-fade-in animation-order-1">
-                                <p class="ex-subtitle">experience</p>
-                                <h2 class="ex-name">Soft Tech (2 Years)</h2>
-                                <h3 class="ex-title">UI/UX Designer</h3>
-                                <p class="ex-para">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum
-                                    desi dolore eu fugiat nulla pariatu Duis aute irure.</p>
-                            </div>
-                            <div class="experience-content tmp-scroll-trigger tmp-fade-in animation-order-2">
-                                <p class="ex-subtitle">experience</p>
-                                <h2 class="ex-name">ModernTech (3 Years)</h2>
-                                <h3 class="ex-title">App Developer</h3>
-                                <p class="ex-para">In this portfolio, you’ll find a curated selection of projects that highlight my skills in [Main Areas, e.g., responsive web design.</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-lg-6">
-                        <div class="experiences-wrap-right-content">
-                            <img class="tmp-scroll-trigger tmp-zoom-in animation-order-1" src="assets/images/experiences/expert-img.jpg" alt="expert-img">
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- Tpm Education Experience Area End -->
-
-    <!-- Tpm Our Supported Company Area Start -->
-    <div class="our-supported-company-area tmp-section-gapTop">
-        <div class="container">
-            <div class="row justify-content-center">
-                <div class="col-xl-3 col-lg-3 col-md-3 col-sm-6">
-                    <div class="support-company-logo tmp-scroll-trigger tmp-fade-in animation-order-1">
-                        <img src="assets/images/our-supported-company/company-logo-1.svg" alt="Reeni - Personal Portfolio HTML Template">
-                    </div>
-                </div>
-                <div class="col-xl-3 col-lg-3 col-md-3 col-sm-6">
-                    <div class="support-company-logo tmp-scroll-trigger tmp-fade-in animation-order-2">
-                        <img src="assets/images/our-supported-company/company-logo-2.svg" alt="Reeni - Personal Portfolio HTML Template">
-                    </div>
-                </div>
-                <div class="col-xl-3 col-lg-3 col-md-3 col-sm-6">
-                    <div class="support-company-logo tmp-scroll-trigger tmp-fade-in animation-order-3">
-                        <img src="assets/images/our-supported-company/company-logo-3.svg" alt="Reeni - Personal Portfolio HTML Template">
-                    </div>
-                </div>
-                <div class="col-xl-3 col-lg-3 col-md-3 col-sm-6">
-                    <div class="support-company-logo tmp-scroll-trigger tmp-fade-in animation-order-4">
-                        <img src="assets/images/our-supported-company/company-logo-4.svg" alt="Reeni - Personal Portfolio HTML Template">
-                    </div>
-                </div>
-                <div class="col-xl-3 col-lg-3 col-md-3 col-sm-6">
-                    <div class="support-company-logo tmp-scroll-trigger tmp-fade-in animation-order-5">
-                        <img src="assets/images/our-supported-company/company-logo-5.svg" alt="Reeni - Personal Portfolio HTML Template">
-                    </div>
-                </div>
-                <div class="col-xl-3 col-lg-3 col-md-3 col-sm-6">
-                    <div class="support-company-logo tmp-scroll-trigger tmp-fade-in animation-order-6">
-                        <img src="assets/images/our-supported-company/company-logo-6.svg" alt="Reeni - Personal Portfolio HTML Template">
-                    </div>
-                </div>
-                <div class="col-xl-3 col-lg-3 col-md-3 col-sm-6">
-                    <div class="support-company-logo tmp-scroll-trigger tmp-fade-in animation-order-7">
-                        <img src="assets/images/our-supported-company/company-logo-7.svg" alt="Reeni - Personal Portfolio HTML Template">
-                    </div>
-                </div>
-                <div class="col-xl-3 col-lg-3 col-md-3 col-sm-6">
-                    <div class="support-company-logo tmp-scroll-trigger tmp-fade-in animation-order-8">
-                        <img src="assets/images/our-supported-company/company-logo-8.svg" alt="Reeni - Personal Portfolio HTML Template">
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- Tpm Our Supported Company Area End -->
-
-    <!-- Tpm Latest Portfolio Area Start -->
-    <div class="latest-portfolio-area custom-column-grid tmp-section-gapTop">
-        <div class="container">
-            <div class="section-head mb--60">
-                <div class="section-sub-title center-title tmp-scroll-trigger tmp-fade-in animation-order-1">
-                    <span class="subtitle">Latest Portfolio</span>
-                </div>
-                <h2 class="title split-collab tmp-scroll-trigger tmp-fade-in animation-order-2">Transforming Ideas into
-                    <br> Exceptional
-                </h2>
-                <p class="description section-sm tmp-scroll-trigger tmp-fade-in animation-order-3">Business consulting
-                    consultants provide expert advice and guida
-                    businesses to help them improve their performance, efficiency, and organizational</p>
-            </div>
-
-            <div class="row">
-                <div class="col-lg-6 col-sm-6">
-                    <div class="latest-portfolio-card tmp-hover-link tmp-scroll-trigger tmp-fade-in animation-order-1">
-                        <div class="portfoli-card-img">
-                            <div class="img-box v2">
-                                <a class="tmp-scroll-trigger tmp-zoom-in animation-order-1" href="project-details-white.html">
-                                    <img class="w-100" src="assets/images/latest-portfolio/portfoli-img-1.jpg" alt="Thumbnail">
-                                </a>
-                            </div>
-                        </div>
-                        <div class="portfolio-card-content-wrap">
-                            <div class="content-left">
-                                <h3 class="portfolio-card-title"><a class="link" href="project-details-white.html">Digital
-                                        Transformation Advisors</a></h3>
-                                <p class="portfoli-card-para">Development Coaches</p>
-                            </div>
-                            <a href="project-details-white.html" class="tmp-arrow-icon-btn">
-                                <div class="btn-inner">
-                                    <i class="tmp-icon fa-solid fa-arrow-up-right"></i>
-                                    <i class="tmp-icon-bottom fa-solid fa-arrow-up-right"></i>
-                                </div>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-lg-6 col-sm-6">
-                    <div class="latest-portfolio-card tmp-hover-link tmp-scroll-trigger tmp-fade-in animation-order-2">
-                        <div class="portfoli-card-img">
-                            <div class="img-box v2">
-                                <a class="tmp-scroll-trigger tmp-zoom-in animation-order-1" href="project-details-white.html">
-                                    <img class="w-100" src="assets/images/latest-portfolio/portfoli-img-2.jpg" alt="Thumbnail">
-                                </a>
-                            </div>
-                        </div>
-                        <div class="portfolio-card-content-wrap">
-                            <div class="content-left">
-                                <h3 class="portfolio-card-title"><a class="link" href="project-details-white.html">My work is driven by the belief that thoughtful.</a></h3>
-                                <p class="portfoli-card-para">Development App</p>
-                            </div>
-                            <a href="project-details-white.html" class="tmp-arrow-icon-btn">
-                                <div class="btn-inner">
-                                    <i class="tmp-icon fa-solid fa-arrow-up-right"></i>
-                                    <i class="tmp-icon-bottom fa-solid fa-arrow-up-right"></i>
-                                </div>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-lg-6 col-sm-6">
-                    <div class="latest-portfolio-card tmp-hover-link tmp-scroll-trigger tmp-fade-in animation-order-3">
-                        <div class="portfoli-card-img">
-                            <div class="img-box v2">
-                                <a class="tmp-scroll-trigger tmp-zoom-in animation-order-1" href="project-details-white.html">
-                                    <img class="w-100" src="assets/images/latest-portfolio/portfoli-img-3.jpg" alt="Thumbnail">
-                                </a>
-                            </div>
-                        </div>
-                        <div class="portfolio-card-content-wrap">
-                            <div class="content-left">
-                                <h3 class="portfolio-card-title"><a class="link" href="project-details-white.html">In this portfolio, you’ll find a curated selection</a></h3>
-                                <p class="portfoli-card-para">Web Design</p>
-                            </div>
-                            <a href="project-details-white.html" class="tmp-arrow-icon-btn">
-                                <div class="btn-inner">
-                                    <i class="tmp-icon fa-solid fa-arrow-up-right"></i>
-                                    <i class="tmp-icon-bottom fa-solid fa-arrow-up-right"></i>
-                                </div>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-lg-6 col-sm-6">
-                    <div class="latest-portfolio-card tmp-hover-link tmp-scroll-trigger tmp-fade-in animation-order-4">
-                        <div class="portfoli-card-img">
-                            <div class="img-box v2">
-                                <a class="tmp-scroll-trigger tmp-zoom-in animation-order-1" href="project-details-white.html">
-                                    <img class="w-100" src="assets/images/latest-portfolio/portfoli-img-4.jpg" alt="Thumbnail">
-                                </a>
-                            </div>
-                        </div>
-                        <div class="portfolio-card-content-wrap">
-                            <div class="content-left">
-                                <h3 class="portfolio-card-title"><a class="link" href="project-details-white.html">I’ve had the privilege of working with various</a></h3>
-                                <p class="portfoli-card-para">App Development</p>
-                            </div>
-                            <a href="project-details-white.html" class="tmp-arrow-icon-btn">
-                                <div class="btn-inner">
-                                    <i class="tmp-icon fa-solid fa-arrow-up-right"></i>
-                                    <i class="tmp-icon-bottom fa-solid fa-arrow-up-right"></i>
-                                </div>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- Tpm Latest Portfolio Area End -->
-
-    <!-- Tpm My Skill Area Start -->
-    <section class="my-skill tmp-section-gapTop">
-        <div class="container">
-            <div class="section-head text-align-left mb--50">
-                <div class="section-sub-title tmp-scroll-trigger tmp-fade-in animation-order-1">
-                    <span class="subtitle">My Skill</span>
-                </div>
-                <h2 class="title split-collab tmp-scroll-trigger tmp-fade-in animation-order-2">Elevated Designs
-                    Personalized <br> the best Experiences</h2>
-            </div>
-            <div class="services-widget v1">
-                <div class="service-item current tmp-scroll-trigger tmp-fade-in animation-order-1">
-                    <div class="my-skill-card">
-                        <div class="card-icon">
-                            <i class="fa-light fa-building-columns"></i>
-                        </div>
-                        <div class="card-title">
-                            <h3 class="main-title">Ui/visual Design</h3>
-                            <p class="sub-title">21 Done</p>
-                        </div>
-                        <p class="card-para">My work is driven by the belief that thoughtful design and strategic planning can empower brands strategic planning can empower brands</p>
-                        <a href="#" class="read-more-btn">Read More <span class="read-more-icon"><i
-                        class="fa-solid fa-angle-right"></i></span></a>
-                    </div>
-                    <button class="service-link modal-popup"></button>
-                </div>
-                <div class="service-item tmp-scroll-trigger tmp-fade-in animation-order-2">
-                    <div class="my-skill-card">
-                        <div class="card-icon">
-                            <i class="fa-light fa-calendar"></i>
-                        </div>
-                        <div class="card-title">
-                            <h3 class="main-title">Ui/visual Design</h3>
-                            <p class="sub-title">21 Done</p>
-                        </div>
-                        <p class="card-para">In this portfolio, you’ll find a curated selection of projects that highlight my skills in [Main Areas, e.g., responsive web design</p>
-                        <a href="#" class="read-more-btn">Read More <span class="read-more-icon"><i
-                        class="fa-solid fa-angle-right"></i></span></a>
-                    </div>
-                    <button class="service-link modal-popup"></button>
-                </div>
-                <div class="service-item tmp-scroll-trigger tmp-fade-in animation-order-3">
-                    <div class="my-skill-card">
-                        <div class="card-icon">
-                            <i class="fa-light fa-pen-nib"></i>
-                        </div>
-                        <div class="card-title">
-                            <h3 class="main-title">Motion Design</h3>
-                            <p class="sub-title">20 Done</p>
-                        </div>
-                        <p class="card-para">Each project here showcases my commitment to excellence and adaptability, tailored to meet each client’s unique needs</p>
-                        <a href="#" class="read-more-btn">Read More <span class="read-more-icon"><i
-                        class="fa-solid fa-angle-right"></i></span></a>
-                    </div>
-                    <button class="service-link modal-popup"></button>
-                </div>
-                <div class="active-bg wow fadeInUp mleave"></div>
-            </div>
-        </div>
-    </section>
-    <!-- Tpm My Skill Area End -->
-
-    <!-- Tpm Testimonial Area Start -->
-    <section class="testimonial tmp-section-gapTop">
-        <div class="testimonial-wrapper">
-            <div class="container">
-                <div class="swiper testimonial-swiper">
-                    <div class="swiper-wrapper">
-                        <div class="swiper-slide">
-                            <div class="testimonial-card">
-                                <div class="card-content-wrap">
-                                    <h2 class="text-doc">Working with themespark was an absolute pleasure! They understood my vision immediately and brought it to life even better than I’d imagined.</h2>
-                                    <h3 class="card-title">Cameron Williamson</h3>
-                                    <p class="card-para">Ui/Ux Designer</p>
-                                    <div class="testimonital-icon">
-                                        <img src="assets/images/testimonial/testimonial-icon.svg" alt="testimonial-icon">
-                                    </div>
-                                </div>
-                                <div class="testimonial-card-img">
-                                    <img class="tmp-scroll-trigger tmp-zoom-in animation-order-1" src="assets/images/testimonial/bg-image-1png.png" alt="bg-image">
-                                </div>
-                            </div>
-                        </div>
-                        <div class="swiper-slide">
-                            <div class="testimonial-card">
-                                <div class="card-content-wrap">
-                                    <h2 class="text-doc">ThemesPark is incredibly talented and detail-oriented. They took the time to understand my brand and created something truly unique</h2>
-                                    <h3 class="card-title">Cameron Williamson</h3>
-                                    <p class="card-para">Ui/Ux Designer</p>
-                                    <div class="testimonital-icon">
-                                        <img src="assets/images/testimonial/testimonial-icon.svg" alt="testimonial-icon">
-                                    </div>
-                                </div>
-                                <div class="testimonial-card-img">
-                                    <img class="tmp-scroll-trigger tmp-zoom-in animation-order-2" src="assets/images/testimonial/bg-image-2.png" alt="bg-image">
-                                </div>
-                            </div>
-                        </div>
-                        <div class="swiper-slide">
-                            <div class="testimonial-card">
-                                <div class="card-content-wrap">
-                                    <h2 class="text-doc">A personal portfolio is a curated collection of an individual's
-                                        professional work, showcasing their skills, experience, and achievements</h2>
-                                    <h3 class="card-title">Cameron Williamson</h3>
-                                    <p class="card-para">Ui/Ux Designer</p>
-                                    <div class="testimonital-icon">
-                                        <img src="assets/images/testimonial/testimonial-icon.svg" alt="testimonial-icon">
-                                    </div>
-                                </div>
-                                <div class="testimonial-card-img">
-                                    <img class="tmp-scroll-trigger tmp-zoom-in animation-order-3" src="assets/images/testimonial/bg-image-1png.png" alt="bg-image">
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <!-- </div> -->
-                <div class="testimonial-btn-next-prev">
-                    <div class="swiper-button-next"><i class="fa-solid fa-arrow-right"></i></div>
-                    <div class="swiper-button-prev"><i class="fa-solid fa-arrow-left"></i></div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- Tpm Testimonial Area End -->
-    <!-- Tpm Get In touch start -->
-    <section class="get-in-touch-area tmp-section-gapTop">
-        <div class="container">
-            <div class="contact-get-in-touch-wrap">
-                <div class="get-in-touch-wrapper tmponhover">
-                    <div class="row g-5 align-items-center">
-                        <div class="col-lg-5">
-                            <div class="section-head text-align-left">
-                                <div class="section-sub-title tmp-scroll-trigger tmp-fade-in animation-order-1">
-                                    <span class="subtitle">GET IN TOUCH</span>
-                                </div>
-                                <h2 class="title split-collab tmp-scroll-trigger tmp-fade-in animation-order-2">Elevate your brand with Me </h2>
-                                <p class="description tmp-scroll-trigger tmp-fade-in animation-order-3">ished fact that a reader will be
-                                    distrol acted bioiiy desig
-                                    ished fact that a reader will acted ished fact that a reader will be distrol
-                                    acted </p>
-                            </div>
-                        </div>
-                        <div class="col-lg-7">
-                            <div class="contact-inner">
-                                <div class="contact-form">
-                                    <div id="form-messages" class="error"></div>
-                                    <form class="tmp-dynamic-form" id="contact-form" method="POST" action="mailer.php">
-                                        <div class="contact-form-wrapper row">
-                                            <div class="col-lg-6">
-                                                <div class="form-group">
-                                                    <input class="input-field" name="name" id="contact-name" placeholder="Your Name" type="text" required>
-                                                </div>
-                                            </div>
-
-                                            <div class="col-lg-6">
-                                                <div class="form-group">
-                                                    <input class="input-field" id="contact-phone" placeholder="Phone Number" type="tel" required>
-                                                </div>
-                                            </div>
-
-                                            <div class="col-lg-6">
-                                                <div class="form-group">
-                                                    <input class="input-field" id="contact-email" name="email" placeholder="Your Email" type="email" required>
-                                                </div>
-                                            </div>
-
-                                            <div class="col-lg-6">
-                                                <div class="form-group">
-                                                    <input class="input-field" type="text" id="subject" name="subject" placeholder="Subject">
-                                                </div>
-                                            </div>
-
-                                            <div class="col-lg-12">
-                                                <div class="form-group">
-                                                    <textarea class="input-field" placeholder="Your Message" name="message" id="contact-message" required></textarea>
-                                                </div>
-                                            </div>
-
-                                            <div class="col-lg-12">
-                                                <div class="tmp-button-here">
-                                                    <button class="tmp-btn hover-icon-reverse radius-round w-100" name="submit" type="submit" id="submit">
-                                                        <span class="icon-reverse-wrapper">
-                                        <span class="btn-text">Appointment Now</span>
-                                                        <span class="btn-icon"><i class="fa-sharp fa-regular fa-arrow-right"></i></span>
-                                                        <span class="btn-icon"><i class="fa-sharp fa-regular fa-arrow-right"></i></span>
-                                                        </span>
-                                                    </button>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </form>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- Tpm Get In touch End -->
-    <!-- Tpm Blog and news Area Start -->
-    <section class="blog-and-news-are tmp-section-gap">
-        <div class="container">
-            <div class="section-head mb--60">
-                <div class="section-sub-title center-title tmp-scroll-trigger tmp-fade-in animation-order-1">
-                    <span class="subtitle">Blog and news</span>
-                </div>
-                <h2 class="title split-collab tmp-scroll-trigger tmp-fade-in animation-order-2">Elevating Personal
-                    Branding the <br> through Powerful Portfolios</h2>
-            </div>
-            <div class="row">
-                <div class="col-lg-4 col-md-6 col-sm-6">
-                    <div class="blog-card tmp-hover-link image-box-hover tmp-scroll-trigger tmp-fade-in animation-order-1">
-                        <div class="img-box">
-                            <a href="blog-details-white.html">
-                                <img class="w-100" src="assets/images/blog/blog-img-1.jpg" alt="Blog Thumbnail">
-                            </a>
-                            <ul class="blog-tags">
-                                <li><span class="tag-icon"><i class="fa-regular fa-user"></i></span>Mesbah</li>
-                                <li><span class="tag-icon"><i class="fa-solid fa-calendar-days"></i></span>April 10</li>
-                            </ul>
-                        </div>
-                        <div class="blog-content-wrap">
-                            <h3 class="blog-title"><a class="link" href="blog-details-white.html">Inspiring the World, One
-                                    Project at a
-                                    Time for the
-                                    man</a></h3>
-                            <div class="more-btn tmp-link-animation">
-                                <a href="blog-details-white.html" class="read-more-btn">Read More <span class="read-more-icon"><i
-                            class="fa-solid fa-angle-right"></i></span></a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 col-sm-6">
-                    <div class="blog-card tmp-hover-link image-box-hover tmp-scroll-trigger tmp-fade-in animation-order-2">
-                        <div class="img-box">
-                            <a href="blog-details-white.html">
-                                <img class="w-100" src="assets/images/blog/blog-img-2.jpg" alt="Blog Thumbnail">
-                            </a>
-                            <ul class="blog-tags">
-                                <li><span class="tag-icon"><i class="fa-regular fa-user"></i></span>Mesbah</li>
-                                <li><span class="tag-icon"><i class="fa-solid fa-calendar-days"></i></span>April 10</li>
-                            </ul>
-                        </div>
-                        <div class="blog-content-wrap">
-                            <h3 class="blog-title"><a class="link" href="blog-details-white.html">Let’s bring your ideas to life! Contact me, and let’s</a></h3>
-                            <div class="more-btn tmp-link-animation">
-                                <a href="blog-details-white.html" class="read-more-btn">Read More <span class="read-more-icon"><i
-                            class="fa-solid fa-angle-right"></i></span></a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 col-sm-6">
-                    <div class="blog-card tmp-hover-link image-box-hover tmp-scroll-trigger tmp-fade-in animation-order-3">
-                        <div class="img-box">
-                            <a href="blog-details-white.html">
-                                <img class="w-100" src="assets/images/blog/blog-img-3.jpg" alt="Blog Thumbnail">
-                            </a>
-                            <ul class="blog-tags">
-                                <li><span class="tag-icon"><i class="fa-regular fa-user"></i></span>Mesbah</li>
-                                <li><span class="tag-icon"><i class="fa-solid fa-calendar-days"></i></span>April 10</li>
-                            </ul>
-                        </div>
-                        <div class="blog-content-wrap">
-                            <h3 class="blog-title"><a class="link" href="blog-details-white.html">Each one showcases my approach and dedication man</a></h3>
-                            <div class="more-btn tmp-link-animation">
-                                <a href="blog-details-white.html" class="read-more-btn">Read More <span class="read-more-icon"><i
-                            class="fa-solid fa-angle-right"></i></span></a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- Tpm Blog and news Area End -->
 </div>

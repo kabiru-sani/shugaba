@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" fill="none">
+  <defs>
+    <linearGradient id="g2-bg" x1="0" y1="0" x2="800" y2="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#020D2E"/>
+      <stop offset="52%" stop-color="#030163"/>
+      <stop offset="100%" stop-color="#0E348A"/>
+    </linearGradient>
+    <radialGradient id="g2-glow" cx="50%" cy="46%" r="50%">
+      <stop offset="0%" stop-color="#5EA9E6" stop-opacity="0.34"/>
+      <stop offset="65%" stop-color="#C8A24A" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#030163" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="g2-gold" x1="250" y1="100" x2="550" y2="440" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8E7B0"/>
+      <stop offset="55%" stop-color="#C8A24A"/>
+      <stop offset="100%" stop-color="#8C6B20"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="560" fill="url(#g2-bg)"/>
+  <rect width="800" height="560" fill="url(#g2-glow)"/>
+  <!-- Globe & Peacekeeping Olive Wreath -->
+  <circle cx="400" cy="265" r="158" stroke="#5EA9E6" stroke-opacity="0.22" stroke-width="1.4" stroke-dasharray="6 8"/>
+  <circle cx="400" cy="265" r="118" fill="#020144" fill-opacity="0.65" stroke="url(#g2-gold)" stroke-width="2.4"/>
+  <ellipse cx="400" cy="265" rx="58" ry="118" stroke="#8CC5F2" stroke-opacity="0.55" stroke-width="1.5"/>
+  <line x1="282" y1="265" x2="518" y2="265" stroke="#8CC5F2" stroke-opacity="0.55" stroke-width="1.5"/>
+  <path d="M298 205C335 220 465 220 502 205" stroke="#8CC5F2" stroke-opacity="0.45" stroke-width="1.4"/>
+  <path d="M298 325C335 310 465 310 502 325" stroke="#8CC5F2" stroke-opacity="0.45" stroke-width="1.4"/>
+  <!-- Laurel Arcs -->
+  <path d="M236 330C264 405 326 446 400 446C474 446 536 405 564 330" stroke="url(#g2-gold)" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M400 100L407 120L428 120L411 132L417 152L400 140L383 152L389 132L372 120L393 120L400 100Z" fill="url(#g2-gold)"/>
+  <rect x="28" y="28" width="744" height="504" rx="18" stroke="#E4C67B" stroke-opacity="0.22" stroke-width="1.2"/>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 340" width="440" height="340" fill="none">
+  <defs>
+    <linearGradient id="mahogany6" x1="0" y1="0" x2="440" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5A2E17"/>
+      <stop offset="100%" stop-color="#271006"/>
+    </linearGradient>
+    <linearGradient id="gold6" x1="40" y1="40" x2="400" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAF0C8"/>
+      <stop offset="50%" stop-color="#D4AF52"/>
+      <stop offset="100%" stop-color="#9A7624"/>
+    </linearGradient>
+  </defs>
+  <rect x="14" y="14" width="412" height="312" rx="10" fill="url(#mahogany6)" stroke="#C8A24A" stroke-width="2.5"/>
+  <rect x="30" y="30" width="380" height="280" rx="6" fill="#030163" stroke="url(#gold6)" stroke-width="2"/>
+  <rect x="42" y="42" width="356" height="256" rx="3" stroke="#E4C67B" stroke-opacity="0.4" stroke-width="1"/>
+  <!-- Laurel & Torch Motif -->
+  <circle cx="220" cy="96" r="32" fill="#020144" stroke="url(#gold6)" stroke-width="2"/>
+  <path d="M220 76L225 90L240 90L228 99L232 113L220 104L208 113L212 99L200 90L215 90L220 76Z" fill="url(#gold6)"/>
+  <text x="220" y="156" text-anchor="middle" fill="#E4C67B" font-family="sans-serif" font-size="9.5" font-weight="700" letter-spacing="2.2">KADUNA COMMUNITY DEVELOPMENT</text>
+  <text x="220" y="190" text-anchor="middle" fill="#FFFFFF" font-family="Georgia, serif" font-size="21" font-weight="700">Patron of Youth &amp; Civic Progress</text>
+  <line x1="124" y1="206" x2="316" y2="206" stroke="#C8A24A" stroke-opacity="0.6" stroke-width="1"/>
+  <text x="220" y="234" text-anchor="middle" fill="#F7E5AE" font-family="sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">CP USMAN MUSA SHUGABA</text>
+  <text x="220" y="258" text-anchor="middle" fill="#D5DAF0" font-family="Georgia, serif" font-size="10.5" font-style="italic">Boreholes • Solar Security • Scholarships • Sports</text>
+</svg>

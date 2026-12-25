@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" fill="none">
+  <defs>
+    <linearGradient id="g3-bg" x1="0" y1="0" x2="800" y2="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#020144"/>
+      <stop offset="55%" stop-color="#030163"/>
+      <stop offset="100%" stop-color="#1E1AB5"/>
+    </linearGradient>
+    <radialGradient id="g3-glow" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#E4C67B" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#030163" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="g3-gold" x1="200" y1="100" x2="600" y2="440" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7E5AE"/>
+      <stop offset="50%" stop-color="#C8A24A"/>
+      <stop offset="100%" stop-color="#917025"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="560" fill="url(#g3-bg)"/>
+  <rect width="800" height="560" fill="url(#g3-glow)"/>
+  <!-- Community Outreach & Solar Lighting Skyline -->
+  <circle cx="400" cy="180" r="56" fill="#020144" fill-opacity="0.7" stroke="url(#g3-gold)" stroke-width="2.4"/>
+  <g stroke="url(#g3-gold)" stroke-width="2" stroke-linecap="round">
+    <path d="M400 94V112M400 248V266M314 180H332M468 180H486"/>
+    <path d="M339 119L352 132M448 228L461 241M461 119L448 132M352 228L339 241"/>
+  </g>
+  <!-- Community Roofs & Arches -->
+  <path d="M120 420V336L210 278L300 336V420" fill="#FFFFFF" fill-opacity="0.06" stroke="#E4C67B" stroke-opacity="0.5" stroke-width="2"/>
+  <path d="M290 420V314L400 248L510 314V420" fill="#020144" fill-opacity="0.82" stroke="url(#g3-gold)" stroke-width="2.4"/>
+  <path d="M500 420V336L590 278L680 336V420" fill="#FFFFFF" fill-opacity="0.06" stroke="#E4C67B" stroke-opacity="0.5" stroke-width="2"/>
+  <path d="M372 420V364C372 348 385 336 400 336C415 336 428 348 428 364V420" stroke="url(#g3-gold)" stroke-width="2"/>
+  <line x1="90" y1="420" x2="710" y2="420" stroke="#E4C67B" stroke-opacity="0.6" stroke-width="2"/>
+  <rect x="28" y="28" width="744" height="504" rx="18" stroke="#E4C67B" stroke-opacity="0.22" stroke-width="1.2"/>
+</svg>

@@ -40,6 +40,10 @@
 
         @stack('modals')
 
-        @livewireScripts
+        {!! str_replace(
+            'data-update-uri="/livewire/update"',
+            'data-update-uri="'.url('/livewire/update').'"',
+            \Livewire\Mechanisms\FrontendAssets\FrontendAssets::scripts(['url' => url('/livewire/livewire.js')])
+        ) !!}
     </body>
 </html>

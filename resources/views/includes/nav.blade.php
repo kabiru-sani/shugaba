@@ -1,215 +1,67 @@
-<!-- tpm-header-area start -->
-<header class="tmp-header-area-start header-one header--sticky header--transparent">
-    <div class="container">
-        <div class="row">
-            <div class="col-lg-12">
-                <div class="header-content">
-                    <div class="logo">
-                        <a href="{{ route('home') }}">
-                            <img class="logo-dark" src="{{ asset('assets/images/logo/shugaba.png') }}"
-                                alt="CD Usman Musa Shugaba" width="150" height="50">
-                            <img class="logo-white" src="{{ asset('assets/images/logo/shugaba.png') }}"
-                                alt="CD Usman Musa Shugaba" width="150" height="50">
-                        </a>
-                    </div>
-                    <nav class="tmp-mainmenu-nav d-none d-xl-block">
-                        <ul class="tmp-mainmenu">
-                            <li>
-                                <a href="{{ route('home') }}">Home</a>
-                            </li>
-                            <li>
-                                <a href="{{ route('about') }}">About</a>
-                            </li>
-                            <li class="has-dropdown">
-                                <a href="#">Projects
-                                    <i class="fa-regular fa-chevron-down"></i>
-                                </a>
-                                <ul class="submenu">
-                                    <li><a href="#">Ongoing Projects</a></li>
-                                    <li><a href="#">Completed Projects</a></li>
-                                    <li><a href="#">Community Services</a></li>
-                                </ul>
-                            </li>
-                            <li class="has-dropdown">
-                                <a href="#">Blogs
-                                    <i class="fa-regular fa-chevron-down"></i>
-                                </a>
-                                <ul class="submenu">
-                                    <li><a href="blog-white.html">Blog Classic</a></li>
-                                    <li><a href="blog-white-col-4.html">Blog Column 3</a></li>
-                                    <li><a href="blog-details-white.html">Blog Details</a></li>
-                                </ul>
-                            </li>
-                            <li>
-                                <a href="#">Contact</a>
-                            </li>
-                        </ul>
+<header id="sg-header" class="sg-header">
+    <div class="sg-container">
+        <div class="sg-nav-inner">
+            <a href="{{ route('home') }}" class="sg-brand" aria-label="CP Usman Musa Shugaba Home">
+                <span class="sg-crest" aria-hidden="true">UMS</span>
+                <span class="sg-brand-text">
+                    <span class="sg-brand-name">Usman Musa Shugaba</span>
+                    <span class="sg-brand-sub">Commissioner of Police</span>
+                </span>
+            </a>
 
-                    </nav>
-                    <div class="tmp-header-right">
-                        <div class="social-share-wrapper d-none d-md-block">
-                            <div class="social-link">
-                                <a href="#"><i class="fa-brands fa-instagram"></i></a>
-                                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
-                                <a href="#"><i class="fa-brands fa-twitter"></i></a>
-                                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
-                            </div>
-                        </div>
-                        <div class="actions-area">
-                            <div class="tmp-side-collups-area d-none d-xl-block">
-                                <button class="tmp-menu-bars tmp_button_active"><i
-                                        class="fa-regular fa-bars-staggered"></i></button>
-                            </div>
-                            <div class="tmp-side-collups-area d-block d-xl-none">
-                                <button class="tmp-menu-bars humberger_menu_active"><i
-                                        class="fa-regular fa-bars-staggered"></i></button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+            <nav aria-label="Primary navigation">
+                <ul class="sg-nav-links">
+                    <li><a href="{{ route('home') }}" class="{{ request()->routeIs('home') ? 'active' : '' }}">Home</a></li>
+                    <li><a href="{{ route('about') }}" class="{{ request()->routeIs('about') ? 'active' : '' }}">Biography</a></li>
+                    <li><a href="{{ route('initiatives') }}" class="{{ request()->routeIs('initiatives') ? 'active' : '' }}">Initiatives</a></li>
+                    <li><a href="{{ route('bulletin') }}" class="{{ request()->routeIs('bulletin') ? 'active' : '' }}">Bulletin</a></li>
+                    <li><a href="{{ route('contact') }}" class="{{ request()->routeIs('contact') ? 'active' : '' }}">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="sg-nav-actions">
+                <a href="{{ route('contact') }}" class="sg-nav-cta">Official Inquiries</a>
+                <button id="sg-mobile-toggle" class="sg-mobile-toggle" type="button" aria-label="Open menu">
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                        <line x1="4" y1="7" x2="20" y2="7"/>
+                        <line x1="4" y1="12" x2="20" y2="12"/>
+                        <line x1="4" y1="17" x2="15" y2="17"/>
+                    </svg>
+                </button>
             </div>
         </div>
     </div>
 </header>
-<!-- tpm-header-area end -->
-<div class="d-none d-xl-block">
-    <div class="tmp-sidebar-area tmp_side_bar">
-        <div class="inner">
-            <div class="top-area">
-                <a href="{{ route('home') }}" class="logo">
-                    <img class="logo-dark" src="{{ asset('assets/images/logo/shugaba.png') }}"
-                        alt="CP Usman Musa Shugaba" width="150" height="50">
-                    <img class="logo-white" src="{{ asset('assets/images/logo/shugaba.png') }}"
-                        alt="CP Usman Musa Shugaba" width="150" height="50">
-                </a>
-                <div class="close-icon-area">
-                    <button class="tmp-round-action-btn close_side_menu_active">
-                        <i class="fa-sharp fa-light fa-xmark"></i>
-                    </button>
-                </div>
-            </div>
-            <div class="content-wrapper">
-                <div class="image-area-feature">
-                    <a href="{{ route('home') }}">
-                        <img src="{{ asset('assets/images/logo/man.png') }}" alt="personal-logo">
-                    </a>
-                </div>
-                <h5 class="title mt--30">Freelancer delivering exceptional Webflow, and Next.js solutions.</h5>
-                <p class="disc">I am a skilled freelancer specializing in Webflow development, Figma design, and Next.js
-                    projects. I deliver creative, dynamic, and user-centric web solutions.
-                </p>
-                <div class="short-contact-area">
-                    <!-- single contact information -->
-                    <div class="single-contact">
-                        <i class="fa-solid fa-phone"></i>
-                        <div class="information tmp-link-animation">
-                            <span>Call Now</span>
-                            <a href="#" class="number">+92 (8800) - 98670</a>
-                        </div>
-                    </div>
-                    <!-- single contact information end -->
 
-                    <!-- single contact information -->
-                    <div class="single-contact">
-                        <i class="fa-solid fa-envelope"></i>
-                        <div class="information tmp-link-animation">
-                            <span>Mail Us</span>
-                            <a href="#" class="number">info@cpums.com</a>
-                        </div>
-                    </div>
-                    <!-- single contact information end -->
-
-                    <!-- single contact information -->
-                    <div class="single-contact">
-                        <i class="fa-solid fa-location-crosshairs"></i>
-                        <div class="information tmp-link-animation">
-                            <span>My Address</span>
-                            <span class="number">123, Kaduna Nigeria</span>
-                        </div>
-                    </div>
-                    <!-- single contact information end -->
-                </div>
-                <!-- social area start -->
-                <div class="social-wrapper mt--20">
-                    <span class="subtitle">follow me</span>
-                    <div class="social-link">
-                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
-                        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
-                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
-                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
-                    </div>
-                </div>
-                <!-- social area end -->
-            </div>
-        </div>
+<div id="sg-drawer-backdrop" class="sg-drawer-backdrop" aria-hidden="true"></div>
+<aside id="sg-drawer" class="sg-drawer" aria-label="Mobile navigation">
+    <div class="sg-drawer-head">
+        <a href="{{ route('home') }}" class="sg-brand">
+            <span class="sg-crest" aria-hidden="true">UMS</span>
+            <span class="sg-brand-text">
+                <span class="sg-brand-name" style="color:#fff;">Usman M. Shugaba</span>
+                <span class="sg-brand-sub">Commissioner of Police</span>
+            </span>
+        </a>
+        <button id="sg-drawer-close" class="sg-drawer-close" type="button" aria-label="Close menu">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                <line x1="18" y1="6" x2="6" y2="18"/>
+                <line x1="6" y1="6" x2="18" y2="18"/>
+            </svg>
+        </button>
     </div>
-    <a class="overlay_close_side_menu close_side_menu_active" href="javascript:void(0);"></a>
-</div>
 
-<div class="d-block d-xl-none">
-    <div class="tmp-popup-mobile-menu">
-        <div class="inner">
-            <div class="header-top">
-                <div class="logo">
-                    <a href="{{ route('home') }}" class="logo-area">
-                        <img class="logo-dark" src="{{ asset('images/logo/white-logo-reeni.png') }}"
-                            alt="CP Usman Musa Shugaba">
-                        <img class="logo-white" src="{{ asset('images/logo/logo-white.png') }}"
-                            alt="CP Usman Musa Shugaba">
-                    </a>
+    <ul class="sg-drawer-nav">
+        <li><a href="{{ route('home') }}" class="{{ request()->routeIs('home') ? 'active' : '' }}">Home <span>&rarr;</span></a></li>
+        <li><a href="{{ route('about') }}" class="{{ request()->routeIs('about') ? 'active' : '' }}">Biography <span>&rarr;</span></a></li>
+        <li><a href="{{ route('initiatives') }}" class="{{ request()->routeIs('initiatives') ? 'active' : '' }}">Initiatives &amp; Philanthropy <span>&rarr;</span></a></li>
+        <li><a href="{{ route('bulletin') }}" class="{{ request()->routeIs('bulletin') ? 'active' : '' }}">Bulletin &amp; Media <span>&rarr;</span></a></li>
+        <li><a href="{{ route('contact') }}" class="{{ request()->routeIs('contact') ? 'active' : '' }}">Contact Office <span>&rarr;</span></a></li>
+    </ul>
 
-                </div>
-                <div class="close-menu">
-                    <button class="close-button tmp-round-action-btn">
-                        <i class="fa-sharp fa-light fa-xmark"></i>
-                    </button>
-                </div>
-            </div>
-            <ul class="tmp-mainmenu">
-                <li>
-                    <a href="{{ route('home') }}">Home</a>
-                </li>
-                <li>
-                    <a href="{{ route('about') }}">About</a>
-                </li>
-                <li class="has-dropdown">
-                    <a href="#">Projects
-                        <i class="fa-regular fa-chevron-down"></i>
-                    </a>
-                    <ul class="submenu">
-                        <li><a href="#">Ongoing Projects</a></li>
-                        <li><a href="#">Completed Projects</a></li>
-                        <li><a href="#">Community Services</a></li>
-                    </ul>
-                </li>
-
-                <li class="has-dropdown">
-                    <a href="#">Blog
-                        <i class="fa-regular fa-chevron-down"></i>
-                    </a>
-                    <ul class="submenu">
-                        <li><a href="#">Blog Classic</a></li>
-                        <li><a href="#">Blog Column 3</a></li>
-                        <li><a href="#">Blog Details</a></li>
-                    </ul>
-                </li>
-
-                <li>
-                    <a href="contact-white.html">Contact</a>
-                </li>
-            </ul>
-
-
-            <div class="social-wrapper mt--40">
-                <span class="subtitle">follow me</span>
-                <div class="social-link">
-                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
-                    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
-                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
-                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
-                </div>
-            </div>
-            <!-- social area end -->
-        </div>
+    <div class="sg-drawer-foot">
+        <p style="margin-bottom:8px;color:#E4C67B;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;font-size:0.72rem;">Office of CP Usman Musa Shugaba</p>
+        <p style="margin-bottom:6px;">Abuja &amp; Kaduna, Federal Republic of Nigeria</p>
+        <p style="margin:0;">info@cpums.com</p>
     </div>
-</div>
+</aside>

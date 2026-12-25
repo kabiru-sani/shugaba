@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" fill="none">
+  <defs>
+    <linearGradient id="bg-lead" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#010025"/>
+      <stop offset="48%" stop-color="#030163"/>
+      <stop offset="100%" stop-color="#0E0B8E"/>
+    </linearGradient>
+    <radialGradient id="glow-lead" cx="50%" cy="38%" r="52%">
+      <stop offset="0%" stop-color="#C8A24A" stop-opacity="0.36"/>
+      <stop offset="100%" stop-color="#030163" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold-lead" x1="250" y1="90" x2="550" y2="410" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F5DF9F"/>
+      <stop offset="50%" stop-color="#C8A24A"/>
+      <stop offset="100%" stop-color="#917025"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg-lead)"/>
+  <rect width="800" height="500" fill="url(#glow-lead)"/>
+  <!-- Architectural Pediment & Columns -->
+  <path d="M160 190L400 92L640 190H160Z" fill="#020144" fill-opacity="0.65" stroke="url(#gold-lead)" stroke-width="2.2" stroke-linejoin="round"/>
+  <line x1="140" y1="206" x2="660" y2="206" stroke="#E4C67B" stroke-opacity="0.6" stroke-width="2"/>
+  <g stroke="#E4C67B" stroke-opacity="0.45" stroke-width="2">
+    <rect x="196" y="218" width="28" height="162" rx="3" fill="#FFFFFF" fill-opacity="0.05"/>
+    <rect x="276" y="218" width="28" height="162" rx="3" fill="#FFFFFF" fill-opacity="0.05"/>
+    <rect x="496" y="218" width="28" height="162" rx="3" fill="#FFFFFF" fill-opacity="0.05"/>
+    <rect x="576" y="218" width="28" height="162" rx="3" fill="#FFFFFF" fill-opacity="0.05"/>
+  </g>
+  <!-- Sovereign Shield Crest in Center -->
+  <path d="M400 218L464 242V302C464 344 436 376 400 392C364 376 336 344 336 302V242L400 218Z" fill="#020144" stroke="url(#gold-lead)" stroke-width="2.8"/>
+  <path d="M400 256L409 282L436 282L414 298L422 324L400 308L378 324L386 298L364 282L391 282L400 256Z" fill="url(#gold-lead)"/>
+  <!-- Base Steps -->
+  <rect x="148" y="392" width="504" height="14" rx="4" fill="#FFFFFF" fill-opacity="0.08" stroke="#E4C67B" stroke-opacity="0.4" stroke-width="1.2"/>
+  <rect x="120" y="412" width="560" height="14" rx="4" fill="#FFFFFF" fill-opacity="0.05" stroke="#E4C67B" stroke-opacity="0.25" stroke-width="1.2"/>
+  <rect x="34" y="34" width="732" height="432" rx="18" stroke="#E4C67B" stroke-opacity="0.22" stroke-width="1.2"/>
+</svg>

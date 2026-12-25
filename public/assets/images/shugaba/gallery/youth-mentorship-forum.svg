@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" fill="none">
+  <defs>
+    <linearGradient id="g4-bg" x1="0" y1="0" x2="800" y2="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#010025"/>
+      <stop offset="50%" stop-color="#030163"/>
+      <stop offset="100%" stop-color="#17139A"/>
+    </linearGradient>
+    <radialGradient id="g4-glow" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#C8A24A" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#030163" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="g4-gold" x1="200" y1="100" x2="600" y2="440" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAF0C8"/>
+      <stop offset="50%" stop-color="#C8A24A"/>
+      <stop offset="100%" stop-color="#8F6E25"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="560" fill="url(#g4-bg)"/>
+  <rect width="800" height="560" fill="url(#g4-glow)"/>
+  <!-- Interlocking Community Hands / Unity Rings -->
+  <circle cx="318" cy="276" r="106" stroke="#E4C67B" stroke-opacity="0.55" stroke-width="2.2"/>
+  <circle cx="482" cy="276" r="106" stroke="#E4C67B" stroke-opacity="0.55" stroke-width="2.2"/>
+  <circle cx="400" cy="212" r="106" fill="#020144" fill-opacity="0.5" stroke="url(#g4-gold)" stroke-width="2.6"/>
+  <path d="M400 166L410 196L442 196L416 214L426 244L400 226L374 244L384 214L358 196L390 196L400 166Z" fill="url(#g4-gold)"/>
+  <rect x="28" y="28" width="744" height="504" rx="18" stroke="#E4C67B" stroke-opacity="0.22" stroke-width="1.2"/>
+</svg>
