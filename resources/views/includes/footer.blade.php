@@ -3,7 +3,7 @@
         <div class="sg-footer-grid">
             <div>
                 <a href="{{ route('home') }}" class="sg-brand" style="margin-bottom:18px;">
-                    <span class="sg-crest" aria-hidden="true">UMS</span>
+                    <x-shugaba-crest :size="50" />
                     <span class="sg-brand-text">
                         <span class="sg-brand-name" style="color:#fff;">Usman Musa Shugaba</span>
                         <span class="sg-brand-sub">Commissioner of Police</span>

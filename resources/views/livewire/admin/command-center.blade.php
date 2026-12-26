@@ -7,7 +7,7 @@
     ====================================================================== --}}
     <aside class="adm-sidebar {{ $mobileSidebarOpen ? 'open' : '' }}" aria-label="Admin navigation">
         <div class="adm-sidebar-head">
-            <span class="adm-crest" aria-hidden="true">UMS</span>
+            <x-shugaba-crest :size="44" />
             <div>
                 <div class="adm-sidebar-brand-name">Shugaba CMS</div>
                 <div class="adm-sidebar-brand-sub">Executive Studio</div>

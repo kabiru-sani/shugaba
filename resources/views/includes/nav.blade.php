@@ -2,7 +2,7 @@
     <div class="sg-container">
         <div class="sg-nav-inner">
             <a href="{{ route('home') }}" class="sg-brand" aria-label="CP Usman Musa Shugaba Home">
-                <span class="sg-crest" aria-hidden="true">UMS</span>
+                <x-shugaba-crest :size="48" />
                 <span class="sg-brand-text">
                     <span class="sg-brand-name">Usman Musa Shugaba</span>
                     <span class="sg-brand-sub">Commissioner of Police</span>
@@ -37,7 +37,7 @@
 <aside id="sg-drawer" class="sg-drawer" aria-label="Mobile navigation">
     <div class="sg-drawer-head">
         <a href="{{ route('home') }}" class="sg-brand">
-            <span class="sg-crest" aria-hidden="true">UMS</span>
+            <x-shugaba-crest :size="44" />
             <span class="sg-brand-text">
                 <span class="sg-brand-name" style="color:#fff;">Usman M. Shugaba</span>
                 <span class="sg-brand-sub">Commissioner of Police</span>

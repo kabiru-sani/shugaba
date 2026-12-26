@@ -6,11 +6,6 @@
         <div class="sg-container">
             <div class="sg-hero-grid">
                 <div>
-                    <div class="sg-hero-badge">
-                        <span class="sg-hero-badge-dot"></span>
-                        {{ $settings['hero_badge'] }}
-                    </div>
-
                     <h1 class="sg-hero-title">
                         {{ $settings['hero_title_main'] }} <span class="gold-accent">{{ $settings['hero_title_accent'] }}</span>
                     </h1>

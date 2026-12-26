@@ -318,6 +318,20 @@ p {
     gap: 13px;
 }
 
+.sg-crest-emblem {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    filter: drop-shadow(0 6px 14px rgba(1, 0, 41, 0.28));
+    transition: transform 0.28s var(--ease), filter 0.28s var(--ease);
+}
+
+.sg-brand:hover .sg-crest-emblem {
+    transform: translateY(-1px) scale(1.04);
+    filter: drop-shadow(0 8px 18px rgba(200, 162, 74, 0.35));
+}
+
 .sg-crest {
     width: 44px;
     height: 44px;
@@ -336,7 +350,21 @@ p {
     transition: all 0.3s var(--ease);
 }
 
-.sg-header.is-scrolled .sg-crest {
+.sg-header.is-scrolled .sg-crest-emblem {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    filter: drop-shadow(0 6px 14px rgba(1, 0, 41, 0.28));
+    transition: transform 0.28s var(--ease), filter 0.28s var(--ease);
+}
+
+.sg-brand:hover .sg-crest-emblem {
+    transform: translateY(-1px) scale(1.04);
+    filter: drop-shadow(0 8px 18px rgba(200, 162, 74, 0.35));
+}
+
+.sg-crest {
     background: var(--brand);
     border-color: var(--brand);
     color: var(--gold-light);

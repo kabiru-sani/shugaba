@@ -18,7 +18,7 @@
         {{-- Left Sovereign Executive Showcase --}}
         <div class="adm-login-brand">
             <a href="{{ route('home') }}" style="display:inline-flex;align-items:center;gap:12px;position:relative;z-index:2;">
-                <span class="adm-crest" aria-hidden="true">UMS</span>
+                <x-shugaba-crest :size="48" />
                 <span>
                     <span class="adm-sidebar-brand-name" style="display:block;">Usman Musa Shugaba</span>
                     <span class="adm-sidebar-brand-sub" style="display:block;">Executive CMS Portal</span>
