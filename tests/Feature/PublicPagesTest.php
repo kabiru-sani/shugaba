@@ -100,6 +100,39 @@ class PublicPagesTest extends TestCase
             ->assertSee('President Tinubu Commends CP Usman Musa Shugaba');
     }
 
+    public function test_seo_meta_json_ld_and_sitemap_work(): void
+    {
+        $this->get(route('home'))
+            ->assertOk()
+            ->assertSee('<link rel="canonical"', false)
+            ->assertSee('application/ld+json', false)
+            ->assertSee('"@type":"Person"', false)
+            ->assertSee('"@type":"WebSite"', false)
+            ->assertSee('og:site_name', false);
+
+        $this->get(route('about'))
+            ->assertOk()
+            ->assertSee('"@type":"BreadcrumbList"', false)
+            ->assertSee('og:type" content="profile"', false);
+
+        $this->get(route('bulletin', ['dispatch' => 1]))
+            ->assertOk()
+            ->assertSee('"@type":"NewsArticle"', false);
+
+        $this->get(route('sitemap'))
+            ->assertOk()
+            ->assertHeader('Content-Type', 'application/xml; charset=UTF-8')
+            ->assertSee('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">', false)
+            ->assertSee(route('home'), false)
+            ->assertSee(route('about'), false)
+            ->assertSee(route('initiatives'), false)
+            ->assertSee(route('bulletin'), false);
+
+        $this->get(route('login'))
+            ->assertOk()
+            ->assertSee('noindex, nofollow', false);
+    }
+
     public function test_contact_form_validates_and_submits(): void
     {
         Livewire::test(ContactComponent::class)

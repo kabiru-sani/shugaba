@@ -1,6 +1,7 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\SeoController;
 use App\Livewire\Admin\CommandCenter;
 use App\Livewire\Guest\WelcomeComponent;
 use App\Livewire\Guest\AboutComponent;
@@ -13,6 +14,7 @@ Route::get('/about', AboutComponent::class)->name('about');
 Route::get('/initiatives', InitiativesComponent::class)->name('initiatives');
 Route::get('/bulletin', BulletinComponent::class)->name('bulletin');
 Route::get('/contact', ContactComponent::class)->name('contact');
+Route::get('/sitemap.xml', [SeoController::class, 'sitemap'])->name('sitemap');
 
 Route::middleware([
     'auth:sanctum',

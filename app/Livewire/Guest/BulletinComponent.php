@@ -3,6 +3,7 @@
 namespace App\Livewire\Guest;
 
 use App\Models\Dispatch;
+use App\Support\SeoSchema;
 use Illuminate\Support\Facades\Schema;
 use Livewire\Attributes\Url;
 use Livewire\Component;
@@ -149,6 +150,20 @@ class BulletinComponent extends Component
             ? collect($items)->firstWhere('id', $this->selectedId)
             : null;
 
+        $canonical = $selected
+            ? route('bulletin', ['dispatch' => $selected['id']])
+            : route('bulletin');
+
+        $schemas = [
+            SeoSchema::breadcrumbs([
+                ['name' => 'Home', 'url' => route('home')],
+                ['name' => 'Bulletin & Press Archives', 'url' => route('bulletin')],
+            ]),
+        ];
+        if ($selected) {
+            $schemas[] = SeoSchema::article($selected, $canonical);
+        }
+
         return view('livewire.guest.bulletin-component', [
             'filteredArticles' => $filtered,
             'selectedArticle' => $selected,
@@ -156,7 +171,12 @@ class BulletinComponent extends Component
         ])->layout('layouts.guest', [
             'title' => $selected ? $selected['title'].' — CP Usman Musa Shugaba' : 'Bulletin & Press Archives — CP Usman Musa Shugaba',
             'description' => $selected ? $selected['excerpt'] : 'Dispatches, public service milestones, philanthropy reports, and verified press references for Commissioner of Police Usman Musa Shugaba.',
+            'keywords' => 'CP Usman Musa Shugaba news, President Tinubu CPSO commendation, Shugaba bulletin, Kaduna community development updates, Premium Times Usman Shugaba',
+            'canonical' => $canonical,
+            'ogType' => $selected ? 'article' : 'website',
             'ogImage' => $selected ? asset($selected['image']) : asset('assets/images/shugaba/photos/presidential-congratulations-2026.jpg'),
+            'ogImageAlt' => $selected ? $selected['title'] : 'Bulletin & Press Archives — Office of CP Usman Musa Shugaba',
+            'jsonLd' => $schemas,
         ]);
     }
 }

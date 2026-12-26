@@ -3,6 +3,7 @@
 namespace App\Livewire\Guest;
 
 use App\Models\Initiative;
+use App\Support\SeoSchema;
 use Illuminate\Support\Facades\Schema;
 use Livewire\Attributes\Url;
 use Livewire\Component;
@@ -147,6 +148,20 @@ class InitiativesComponent extends Component
             'security' => count(array_filter($items, fn ($item) => $item['category'] === 'security')),
         ];
 
+        $canonical = $selected
+            ? route('initiatives', ['item' => $selected['id']])
+            : route('initiatives');
+
+        $schemas = [
+            SeoSchema::breadcrumbs([
+                ['name' => 'Home', 'url' => route('home')],
+                ['name' => 'Initiatives & Philanthropy', 'url' => route('initiatives')],
+            ]),
+        ];
+        if ($selected) {
+            $schemas[] = SeoSchema::initiative($selected, $canonical);
+        }
+
         return view('livewire.guest.initiatives-component', [
             'filteredInitiatives' => $filtered,
             'selectedInitiative' => $selected,
@@ -154,7 +169,12 @@ class InitiativesComponent extends Component
         ])->layout('layouts.guest', [
             'title' => $selected ? $selected['title'].' — CP Usman Musa Shugaba' : 'Initiatives & Philanthropy — CP Usman Musa Shugaba',
             'description' => $selected ? $selected['summary'] : 'Explore CP Usman Musa Shugaba\'s documented humanitarian work: 3,000+ orphans educated free, 45+ boreholes, mosque renovations, SME grants, Ramadan & Christmas relief, and international youth football sponsorships.',
+            'keywords' => 'CP Usman Musa Shugaba philanthropy, orphan school Kaduna, 45 boreholes Kaduna, solar street lights Kaduna, youth empowerment Nigeria, SME grants Kaduna',
+            'canonical' => $canonical,
+            'ogType' => $selected ? 'article' : 'website',
             'ogImage' => $selected ? asset($selected['image']) : asset('assets/images/shugaba/photos/orphan-school-kaduna.jpg'),
+            'ogImageAlt' => $selected ? $selected['title'] : 'CP Usman Musa Shugaba Community Initiatives in Kaduna',
+            'jsonLd' => $schemas,
         ]);
     }
 }

@@ -3,18 +3,46 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="{{ $description ?? 'Official portal of Commissioner of Police Usman Musa Shugaba — Public Service, Presidential Security Leadership, Patriotism, and Philanthropy.' }}">
+    @php
+        $metaTitle = $title ?? 'CP Usman Musa Shugaba — Official Portal | Public Service, Leadership & Philanthropy';
+        $metaDescription = $description ?? 'Official portal of Commissioner of Police Usman Musa Shugaba — Chief Personal Security Officer (CPSO) to the President of Nigeria, UN peacekeeping veteran, and philanthropist.';
+        $metaKeywords = $keywords ?? 'CP Usman Musa Shugaba, Usman Musa Shugaba, Commissioner of Police Nigeria, CPSO President Bola Tinubu, Kaduna philanthropy, orphan education Kaduna, Unguwan Muazu, Nigeria Police Force';
+        $metaCanonical = $canonical ?? url()->current();
+        $metaImage = $ogImage ?? asset('assets/images/shugaba/photos/hero-cp-uniform-hd.jpg');
+        $metaImageAlt = $ogImageAlt ?? 'CP Usman Musa Shugaba — Commissioner of Police, Federal Republic of Nigeria';
+        $metaOgType = $ogType ?? 'website';
+    @endphp
+    <meta name="description" content="{{ $metaDescription }}">
+    <meta name="keywords" content="{{ $metaKeywords }}">
+    <meta name="author" content="Office of CP Usman Musa Shugaba">
+    <meta name="robots" content="{{ $robots ?? 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' }}">
     <meta name="theme-color" content="#030163">
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="{{ $ogTitle ?? $title ?? 'CP Usman Musa Shugaba — Official Portal' }}">
-    <meta property="og:description" content="{{ $ogDescription ?? $description ?? 'Official portal of Commissioner of Police Usman Musa Shugaba — Public Service, Presidential Security Leadership, Patriotism, and Philanthropy.' }}">
-    <meta property="og:image" content="{{ $ogImage ?? asset('assets/images/shugaba/photos/hero-cp-uniform-hd.jpg') }}">
-    <meta property="og:url" content="{{ $ogUrl ?? url()->full() }}">
+    <link rel="canonical" href="{{ $metaCanonical }}">
+
+    {{-- Open Graph / Social Sharing --}}
+    <meta property="og:site_name" content="CP Usman Musa Shugaba">
+    <meta property="og:locale" content="en_NG">
+    <meta property="og:type" content="{{ $metaOgType }}">
+    <meta property="og:title" content="{{ $ogTitle ?? $metaTitle }}">
+    <meta property="og:description" content="{{ $ogDescription ?? $metaDescription }}">
+    <meta property="og:image" content="{{ $metaImage }}">
+    <meta property="og:image:alt" content="{{ $metaImageAlt }}">
+    <meta property="og:url" content="{{ $ogUrl ?? $metaCanonical }}">
+
+    {{-- Twitter / X Cards --}}
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="{{ $ogTitle ?? $title ?? 'CP Usman Musa Shugaba — Official Portal' }}">
-    <meta name="twitter:description" content="{{ $ogDescription ?? $description ?? 'Official portal of Commissioner of Police Usman Musa Shugaba.' }}">
-    <meta name="twitter:image" content="{{ $ogImage ?? asset('assets/images/shugaba/photos/hero-cp-uniform-hd.jpg') }}">
-    <title>{{ $title ?? 'CP Usman Musa Shugaba — Official Portal' }}</title>
+    <meta name="twitter:title" content="{{ $ogTitle ?? $metaTitle }}">
+    <meta name="twitter:description" content="{{ $ogDescription ?? $metaDescription }}">
+    <meta name="twitter:image" content="{{ $metaImage }}">
+    <meta name="twitter:image:alt" content="{{ $metaImageAlt }}">
+
+    <title>{{ $metaTitle }}</title>
+
+    @if (! empty($jsonLd))
+        @foreach ($jsonLd as $schema)
+            <script type="application/ld+json">{!! json_encode($schema, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) !!}</script>
+        @endforeach
+    @endif
 
     <link rel="shortcut icon" type="image/svg+xml" href="{{ asset('assets/images/favicon.svg') }}">
     <link rel="preconnect" href="https://fonts.googleapis.com">

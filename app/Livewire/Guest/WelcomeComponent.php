@@ -7,6 +7,7 @@ use App\Models\Dispatch;
 use App\Models\GalleryItem;
 use App\Models\Initiative;
 use App\Models\SiteSetting;
+use App\Support\SeoSchema;
 use Illuminate\Support\Facades\Schema;
 use Livewire\Component;
 
@@ -254,6 +255,15 @@ class WelcomeComponent extends Component
         ])->layout('layouts.guest', [
             'title' => 'CP Usman Musa Shugaba — Official Portal | Public Service, Leadership & Philanthropy',
             'description' => $this->settings['hero_desc'],
+            'keywords' => 'CP Usman Musa Shugaba, Usman Musa Shugaba, Commissioner of Police Nigeria, CPSO President Bola Tinubu, Kaduna philanthropy, orphan education Kaduna, 45 boreholes Kaduna, Unguwan Muazu',
+            'canonical' => route('home'),
+            'ogType' => 'website',
+            'ogImage' => asset($this->settings['hero_image']),
+            'ogImageAlt' => 'CP Usman Musa Shugaba — Commissioner of Police, Federal Republic of Nigeria',
+            'jsonLd' => [
+                SeoSchema::person(),
+                SeoSchema::website(),
+            ],
         ]);
     }
 }
